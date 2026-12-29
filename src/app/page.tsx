@@ -110,7 +110,7 @@ export default function Home() {
             <a href="#schedule" className="hover:text-amber-300 transition">Schedule</a>
             <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
           </nav>
-          <a href={SITE.whatsapp} className="btn-primary !px-5 !py-3">Enroll Now</a>
+          <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary !px-5 !py-3">Enroll Now</a>
         </div>
       </header>
 
@@ -132,7 +132,7 @@ export default function Home() {
                 Learn crypto, Forex &amp; stock indices through a structured 3-level programme &mdash; from fundamentals to advanced strategy development, with real chart practice and risk-first discipline.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href={SITE.whatsapp} className="btn-primary text-base">Enroll Now <span aria-hidden="true" className="ml-2">&rarr;</span></a>
+                <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary text-base">Enroll Now <span aria-hidden="true" className="ml-2">&rarr;</span></a>
                 <a href="#pricing" className="btn-outline text-base">View Fees</a>
               </div>
               <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
@@ -266,7 +266,7 @@ export default function Home() {
                 <p className="text-sm text-slate-400 mb-5">{p.duration} &bull; {p.classes}</p>
                 {p.note && <p className="text-xs text-emerald-300 mb-5">{p.note}</p>}
                 <div className="mt-auto">
-                  <a href={SITE.whatsapp} className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>Enroll Now</a>
+                  <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>Enroll Now</a>
                 </div>
               </div>
             ))}
@@ -312,7 +312,7 @@ export default function Home() {
                 </li>
               ))}
             </ol>
-            <a href={SITE.whatsapp} className="btn-primary mt-8">Message on WhatsApp</a>
+            <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8">Message on WhatsApp</a>
           </div>
         </div>
       </section>
@@ -484,7 +484,7 @@ export default function Home() {
             <h2 className="font-display text-3xl sm:text-5xl font-bold mb-5 leading-tight">Ready to learn trading the <span className="grad-text-warm">professional way</span>?</h2>
             <p className="text-slate-300 text-lg max-w-2xl mb-8 leading-relaxed">Join Eliza Academy&rsquo;s Trading &amp; Financial Markets Programme. Message us for the latest batch, schedule, and enrollment details.</p>
             <div className="flex flex-wrap gap-4">
-              <a href={SITE.whatsapp} className="btn-primary text-base">Enroll on WhatsApp</a>
+              <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary text-base">Enroll on WhatsApp</a>
               <a href={"mailto:" + SITE.email} className="btn-outline text-base">Email Us</a>
             </div>
             <p className="text-xs text-slate-400 mt-6">Educational programme only. No guarantee of trading profits or investment returns.</p>
@@ -505,7 +505,7 @@ export default function Home() {
             <a href="#program" className="hover:text-amber-300 transition">Program</a>
             <a href="#pricing" className="hover:text-amber-300 transition">Fees</a>
             <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
-            <a href={SITE.whatsapp} className="hover:text-amber-300 transition">WhatsApp</a>
+            <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-amber-300 transition">WhatsApp</a>
           </div>
           <div className="text-sm text-slate-500">&copy; {new Date().getFullYear()} Eliza Academy. Educational purposes only.</div>
         </div>
