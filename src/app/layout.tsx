@@ -27,10 +27,16 @@ export const metadata: Metadata = {
     "Eliza Academy trading course","trading education program","trading course fees in Pakistan","trading course price Pakistan","crypto trading course PKR","forex trading course Pakistan","stock trading course Pakistan","TradingView course Pakistan","MetaTrader 5 training","trading classes schedule","beginner to advanced trading program","3 level trading course","trading course in Karachi","trading course in Lahore","trading course in Islamabad","trading course in Rawalpindi","trading course in Faisalabad","trading course in Multan","trading course in Peshawar","trading course in Quetta","trading course in Sialkot","trading course in Gujranwala","online trading course Pakistan","trading classes Pakistan","learn trading Karachi","learn trading Lahore","learn trading Islamabad","forex course Karachi","crypto course Lahore","stock trading course Pakistan online","trading academy Pakistan","trading institute Pakistan"
   ],
   alternates: { canonical: "/" },
-  openGraph: { title: SITE.title, description: SITE.description, url: SITE.url, siteName: SITE.name, type: "website", locale: "en_US" },
-  twitter: { card: "summary_large_image", title: SITE.title, description: SITE.description },
+
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   category: "education",
+  icons: {
+    icon: "/logo.jpeg",
+    shortcut: "/logo.jpeg",
+    apple: "/logo.jpeg",
+  },
+  openGraph: { title: SITE.title, description: SITE.description, url: SITE.url, siteName: SITE.name, type: "website", locale: "en_US" },
+  twitter: { card: "summary_large_image", title: SITE.title, description: SITE.description },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
