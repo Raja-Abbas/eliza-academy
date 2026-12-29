@@ -434,15 +434,26 @@ export default function Home() {
       </section>
 
       <section id="instructor" className="section border-t border-white/10 relative overflow-hidden">
-        <div className="glow" style={{width:400,height:400,top:60,right:"10%",background:"rgba(167,139,250,.14)"}} />
-        <div className="container-shell relative grid lg:grid-cols-[0.95fr_1.05fr] gap-8 items-start">
-          <div className="card p-8 sm:p-10 shimmer-border">
-            <div className="flex items-start gap-5 mb-6">
-              <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-amber-300 via-amber-400 to-orange-500 text-slate-950 flex items-center justify-center text-2xl font-extrabold shadow-lg shadow-amber-500/20 shrink-0">EW</div>
-              <div>
-                <p className="text-sm text-amber-300 font-semibold">Meet Your Trading Instructor</p>
-                <h2 className="font-display text-3xl sm:text-4xl font-bold mt-1 text-white">Elizabeth C.J. Walker</h2>
-                <p className="text-slate-400 mt-2">Founder &amp; Lead Trading Instructor &mdash; Eliza Academy</p>
+        <div className="glow anim-pulse-glow" style={{width:420,height:420,top:40,left:"5%",background:"rgba(251,191,36,.16)"}} />
+        <div className="glow anim-pulse-glow" style={{width:360,height:360,bottom:20,right:"8%",background:"rgba(56,189,248,.14)",animationDelay:"1.5s"}} />
+        <div className="container-shell relative">
+          <div className="max-w-3xl mb-10">
+            <div className="section-kicker">Meet your instructor</div>
+            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-4">Learn from <span className="grad-text">Elizabeth C.J. Walker</span></h2>
+            <p className="muted text-lg leading-relaxed">A dedicated trading educator focused on practical chart analysis, structured strategies, and disciplined risk management.</p>
+          </div>
+          <div className="grid lg:grid-cols-[0.95fr_1.05fr] gap-8 items-start">
+          <div className="card p-6 sm:p-8 shimmer-border">
+            <div className="relative mb-6">
+              <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-r from-amber-400/25 via-sky-400/15 to-violet-400/25 blur-2xl anim-pulse-glow"></div>
+              <div className="relative rounded-[1.5rem] overflow-hidden border border-amber-300/30 shadow-2xl shadow-amber-500/10 bg-[#0b1220]">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#070b14] via-transparent to-amber-200/10 z-10 pointer-events-none"></div>
+                <img src="/elizabeth-walker.jpeg" alt="Elizabeth C.J. Walker - Founder and Lead Trading Instructor at Eliza Academy" className="w-full aspect-[4/4.8] object-cover object-top brightness-[1.08] contrast-[1.02] saturate-[1.05]" loading="lazy" />
+                <div className="absolute bottom-0 left-0 right-0 z-20 p-5 sm:p-6 bg-gradient-to-t from-[#070b14] via-[#070b14]/85 to-transparent">
+                  <p className="text-amber-300 text-sm font-semibold tracking-wide mb-1">Founder &amp; Lead Trading Instructor</p>
+                  <h3 className="font-display text-3xl sm:text-4xl font-bold text-white">Elizabeth C.J. Walker</h3>
+                  <p className="text-slate-300 mt-2">Eliza Academy</p>
+                </div>
               </div>
             </div>
             <p className="text-slate-300 leading-relaxed text-[1.02rem]">
@@ -526,6 +537,7 @@ export default function Home() {
             <p className="text-sm text-slate-300"><span className="text-amber-300 font-semibold">Not in this list?</span> No problem ? students from all cities and regions of Pakistan can contact us on WhatsApp for enrollment.</p>
             <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-outline !py-2.5 !px-4 shrink-0">Ask on WhatsApp</a>
           </div>
+          </div>
         </div>
       </section>
 
@@ -594,6 +606,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 
