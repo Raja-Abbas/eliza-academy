@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/site";
 
-const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-body" });
+const space = Space_Grotesk({ subsets: ["latin"], variable: "--font-display" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: {
-    default: SITE.title,
-    template: "%s | Eliza Academy",
-  },
+  title: { default: SITE.title, template: "%s | Eliza Academy" },
   description: SITE.description,
   keywords: [
     "trading course for beginners","best trading course online","learn trading online","financial markets course",
@@ -29,14 +27,7 @@ export const metadata: Metadata = {
     "Eliza Academy trading course","trading education program"
   ],
   alternates: { canonical: "/" },
-  openGraph: {
-    title: SITE.title,
-    description: SITE.description,
-    url: SITE.url,
-    siteName: SITE.name,
-    type: "website",
-    locale: "en_US",
-  },
+  openGraph: { title: SITE.title, description: SITE.description, url: SITE.url, siteName: SITE.name, type: "website", locale: "en_US" },
   twitter: { card: "summary_large_image", title: SITE.title, description: SITE.description },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   category: "education",
@@ -44,8 +35,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={geist.variable}>
-      <body className="antialiased bg-slate-950 text-slate-100">{children}</body>
+    <html lang="en" className={`${jakarta.variable} ${space.variable}`}>
+      <body className="antialiased bg-[#070b14] text-slate-100">{children}</body>
     </html>
   );
 }
