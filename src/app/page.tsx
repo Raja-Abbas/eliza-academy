@@ -15,10 +15,10 @@ const tools = [
 ];
 
 const pricing = [
-  { name: "Trading Fundamentals", level: "Level 1", duration: "4 weeks", classes: "8 classes", fee: "Rs. 8,000", featured: false },
-  { name: "Technical Analysis", level: "Level 2", duration: "6 weeks", classes: "12 classes", fee: "Rs. 15,000", featured: false },
-  { name: "Advanced Trading", level: "Level 3", duration: "6 weeks", classes: "12 classes", fee: "Rs. 20,000", featured: false },
-  { name: "Complete Trading Programme", level: "All Levels", duration: "16 weeks", classes: "32 classes", fee: "Rs. 38,000", featured: true, note: "Best value - full beginner to advanced path" },
+  { name: "Trading Fundamentals", level: "Level 1", duration: "4 weeks", classes: "8 classes", fee: "Rs. 8,000", featured: false, plan: "level-1" },
+  { name: "Technical Analysis", level: "Level 2", duration: "6 weeks", classes: "12 classes", fee: "Rs. 15,000", featured: false, plan: "level-2" },
+  { name: "Advanced Trading", level: "Level 3", duration: "6 weeks", classes: "12 classes", fee: "Rs. 20,000", featured: false, plan: "level-3" },
+  { name: "Complete Trading Programme", level: "All Levels", duration: "16 weeks", classes: "32 classes", fee: "Rs. 38,000", featured: true, note: "Best value - full beginner to advanced path", plan: "complete" },
 ];
 
 const schedule = [
@@ -280,7 +280,7 @@ export default function Home() {
                 <p className="text-sm text-slate-400 mb-5">{p.duration} &bull; {p.classes}</p>
                 {p.note && <p className="text-xs text-emerald-300 mb-5">{p.note}</p>}
                 <div className="mt-auto">
-                  <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>Enroll Now</a>
+                  <a href={"?plan=" + p.plan + "#enroll"} className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>Enroll Now</a>
                 </div>
               </div>
             ))}

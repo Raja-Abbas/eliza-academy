@@ -1,13 +1,37 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { SITE } from "@/lib/site";
+
+const OPTIONS = [
+  "Level 1 - Trading Fundamentals (Rs. 8,000)",
+  "Level 2 - Technical Analysis (Rs. 15,000)",
+  "Level 3 - Advanced Trading (Rs. 20,000)",
+  "Complete Trading Programme (All Levels) - Rs. 38,000",
+  "Not sure yet (need guidance)",
+];
+
+function planToOption(plan: string | null) {
+  if (!plan) return null;
+  const p = plan.toLowerCase();
+  if (p.includes("level-1") || p.includes("fundamental")) return OPTIONS[0];
+  if (p.includes("level-2") || p.includes("technical")) return OPTIONS[1];
+  if (p.includes("level-3") || p.includes("advanced")) return OPTIONS[2];
+  if (p.includes("complete") || p.includes("all")) return OPTIONS[3];
+  return null;
+}
 
 export default function EnrollForm() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [level, setLevel] = useState("Complete Trading Programme (All Levels)");
+  const [level, setLevel] = useState("Complete Trading Programme (All Levels) - Rs. 38,000");
   const [message, setMessage] = useState("");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const selected = planToOption(params.get("plan"));
+    if (selected) setLevel(selected);
+  }, []);
 
   function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -40,11 +64,7 @@ export default function EnrollForm() {
       <div>
         <label className="block text-sm font-medium text-slate-200 mb-2">Interested in</label>
         <select className={input} value={level} onChange={(e) => setLevel(e.target.value)}>
-          <option>Level 1 - Trading Fundamentals (Rs. 8,000)</option>
-          <option>Level 2 - Technical Analysis (Rs. 15,000)</option>
-          <option>Level 3 - Advanced Trading (Rs. 20,000)</option>
-          <option>Complete Trading Programme (All Levels) - Rs. 38,000</option>
-          <option>Not sure yet (need guidance)</option>
+          {OPTIONS.map((o) => <option key={o} value={o}>{o}</option>)}
         </select>
       </div>
       <div>
