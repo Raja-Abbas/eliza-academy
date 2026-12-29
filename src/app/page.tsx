@@ -111,15 +111,15 @@ export default function Home() {
                 Master Trading & <span className="grad-text">Financial Markets</span> with Confidence
               </h1>
               <p className="mt-6 text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
-                Learn crypto, Forex &amp; stock indices through practical chart lessons, real strategy building, and risk-first discipline ? guided by a professional instructor.
+                Learn crypto, Forex &amp; stock indices through practical chart lessons, real strategy building, and risk-first discipline &mdash; guided by a professional instructor.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href={SITE.whatsapp} className="btn-primary text-base">Join the Programme <span aria-hidden="true" className="ml-2">?</span></a>
+                <a href={SITE.whatsapp} className="btn-primary text-base">Join the Programme <span aria-hidden="true" className="ml-2">&rarr;</span></a>
                 <a href="#program" className="btn-outline text-base">Explore Curriculum</a>
               </div>
               <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
                 {["Practical chart analysis","Paper trading included","Risk management focus"].map((t) => (
-                  <div key={t} className="flex items-center gap-2"><span className="text-emerald-400">?</span><span>{t}</span></div>
+                  <div key={t} className="flex items-center gap-2"><span className="text-emerald-400">&#10003;</span><span>{t}</span></div>
                 ))}
               </div>
               <div className="mt-10 grid grid-cols-3 gap-4 max-w-lg">
@@ -139,14 +139,14 @@ export default function Home() {
                   <div className="flex items-center justify-between gap-4">
                     <div>
                       <div className="text-xs text-amber-300 font-semibold mb-1">LIVE-STYLE LEARNING</div>
-                      <div className="font-display font-bold text-white text-lg">Chart Analysis ? Strategy ? Discipline</div>
+                      <div className="font-display font-bold text-white text-lg">Chart Analysis &bull; Strategy &bull; Discipline</div>
                     </div>
-                    <div className="hidden sm:flex h-12 w-12 rounded-full bg-emerald-400/15 border border-emerald-400/30 items-center justify-center text-emerald-300 text-xl">?</div>
+                    <div className="hidden sm:flex h-12 w-12 rounded-full bg-emerald-400/15 border border-emerald-400/30 items-center justify-center text-emerald-300 text-xl">&#8599;</div>
                   </div>
                 </div>
               </div>
               <div className="mt-4 grid grid-cols-2 gap-3">
-                <div className="card px-4 py-3 flex items-center gap-3"><span className="dot" /><div><div className="text-[11px] text-slate-400">Market focus</div><div className="text-sm font-semibold text-white">Crypto ? Forex ? Indices</div></div></div>
+                <div className="card px-4 py-3 flex items-center gap-3"><span className="dot" /><div><div className="text-[11px] text-slate-400">Market focus</div><div className="text-sm font-semibold text-white">Crypto &bull; Forex &bull; Indices</div></div></div>
                 <div className="card px-4 py-3 flex items-center gap-3"><span className="dot dot-sky" /><div><div className="text-[11px] text-slate-400">Learning mode</div><div className="text-sm font-semibold text-white">Paper Trading Practice</div></div></div>
               </div>
             </div>
@@ -196,7 +196,7 @@ export default function Home() {
                   ["Education with integrity", "No profit promises, no hype. Just skills, discipline, and responsible decision-making."],
                 ].map(([t,d]) => (
                   <div key={t} className="flex gap-4 card p-5 card-hover">
-                    <div className="mt-1 h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 font-bold shrink-0">?</div>
+                    <div className="mt-1 h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 font-bold shrink-0">&#10003;</div>
                     <div><div className="font-semibold text-white font-display text-lg">{t}</div><p className="text-sm text-slate-400 mt-1 leading-relaxed">{d}</p></div>
                   </div>
                 ))}
@@ -223,7 +223,7 @@ export default function Home() {
                   <h3 className="font-display font-semibold text-lg text-white leading-snug">{m.title.replace(/^\d+\.\s*/, "")}</h3>
                 </div>
                 <ul className="space-y-2.5 text-sm text-slate-300">
-                  {m.items.map((it) => <li key={it} className="flex gap-2.5"><span className="text-amber-400 mt-0.5">?</span><span>{it}</span></li>)}
+                  {m.items.map((it) => <li key={it} className="flex gap-2.5"><span className="text-amber-400 mt-0.5">&#9656;</span><span>{it}</span></li>)}
                 </ul>
               </div>
             ))}
@@ -278,7 +278,7 @@ export default function Home() {
                 <div className="text-3xl font-extrabold grad-text-warm mb-2">{p.price}</div>
                 <p className="text-sm text-slate-400 mb-6">Message us on WhatsApp for details.</p>
                 <ul className="space-y-3 text-sm text-slate-200 mb-8 flex-1">
-                  {p.points.map((pt) => <li key={pt} className="flex gap-3"><span className="text-emerald-400 mt-0.5">?</span><span>{pt}</span></li>)}
+                  {p.points.map((pt) => <li key={pt} className="flex gap-3"><span className="text-emerald-400 mt-0.5">&#10003;</span><span>{pt}</span></li>)}
                 </ul>
                 <a href={SITE.whatsapp} className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>{p.cta}</a>
               </div>
@@ -331,7 +331,7 @@ export default function Home() {
             {outcomes.map((o, i) => (
               <div key={o} className="card card-hover p-5">
                 <div className="mb-4 flex items-center justify-between">
-                  <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-emerald-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-emerald-300 font-bold">?</div>
+                  <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-emerald-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-emerald-300 font-bold">&#10003;</div>
                   <span className="text-xs text-slate-500 font-display">{"0" + (i + 1)}</span>
                 </div>
                 <p className="text-sm text-slate-200 leading-relaxed">{o}</p>
@@ -350,7 +350,7 @@ export default function Home() {
               <div>
                 <p className="text-sm text-amber-300 font-semibold">Meet Your Trading Instructor</p>
                 <h2 className="font-display text-3xl sm:text-4xl font-bold mt-1 text-white">Elizabeth C.J. Walker</h2>
-                <p className="text-slate-400 mt-2">Founder &amp; Lead Trading Instructor - Eliza Academy</p>
+                <p className="text-slate-400 mt-2">Founder &amp; Lead Trading Instructor &mdash; Eliza Academy</p>
               </div>
             </div>
             <p className="text-slate-300 leading-relaxed text-[1.02rem]">
@@ -376,7 +376,7 @@ export default function Home() {
               <h3 className="font-display text-xl font-semibold mb-4 text-amber-200">Teaching philosophy</h3>
               <ul className="space-y-3 text-slate-200">
                 {["Understand the market before risking capital.","Develop a strategy before executing a trade.","Protect your capital before pursuing returns."].map((p) => (
-                  <li key={p} className="flex gap-3"><span className="text-amber-400 font-bold">?</span><span>{p}</span></li>
+                  <li key={p} className="flex gap-3"><span className="text-amber-400 font-bold">&rarr;</span><span>{p}</span></li>
                 ))}
               </ul>
             </div>
