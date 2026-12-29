@@ -1,4 +1,5 @@
-import { SITE } from "@/lib/site";
+﻿import { SITE } from "@/lib/site";
+import EnrollForm from "@/components/EnrollForm";
 
 const levels = [
   { level: "Level 1", name: "Trading Fundamentals", badge: "Beginner", duration: "4 weeks", classes: "8 classes", color: "from-emerald-400/20 to-teal-500/10", accent: "text-emerald-300", items: ["Financial market basics","Trading terminology","Candlesticks and chart reading","Support and resistance","TradingView introduction"] },
@@ -110,7 +111,7 @@ export default function Home() {
             <a href="#schedule" className="hover:text-amber-300 transition">Schedule</a>
             <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
           </nav>
-          <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary !px-5 !py-3">Enroll Now</a>
+          <a href="#enroll" className="btn-primary !px-5 !py-3">Enroll Now</a>
         </div>
       </header>
 
@@ -132,7 +133,7 @@ export default function Home() {
                 Learn crypto, Forex &amp; stock indices through a structured 3-level programme &mdash; from fundamentals to advanced strategy development, with real chart practice and risk-first discipline.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary text-base">Enroll Now <span aria-hidden="true" className="ml-2">&rarr;</span></a>
+                <a href="#enroll" className="btn-primary text-base">Enroll Now <span aria-hidden="true" className="ml-2">&rarr;</span></a>
                 <a href="#pricing" className="btn-outline text-base">View Fees</a>
               </div>
               <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
@@ -276,43 +277,53 @@ export default function Home() {
       </section>
 
       <section id="schedule" className="section border-t border-white/10">
-        <div className="container-shell grid lg:grid-cols-2 gap-8 items-start">
-          <div className="card p-8">
-            <div className="section-kicker">Teaching schedule</div>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">Two focused evenings per week</h2>
-            <p className="muted mb-6 leading-relaxed">The planned weekly structure balances theory with hands-on practice so students can learn, apply, and improve consistently.</p>
-            <div className="space-y-4">
-              {schedule.map((s) => (
-                <div key={s.day} className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
-                  <div className="flex items-center gap-4">
-                    <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-amber-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 font-display font-bold">{s.day.slice(0,3)}</div>
-                    <div>
-                      <div className="font-semibold text-white text-lg font-display">{s.day}</div>
-                      <div className="text-sm text-slate-400">{s.focus}</div>
+        <div className="container-shell">
+          <div className="grid lg:grid-cols-2 gap-8 items-start">
+            <div className="card p-8">
+              <div className="section-kicker">Teaching schedule</div>
+              <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">Two focused evenings per week</h2>
+              <p className="muted mb-6 leading-relaxed">The planned weekly structure balances theory with hands-on practice so students can learn, apply, and improve consistently.</p>
+              <div className="space-y-4">
+                {schedule.map((s) => (
+                  <div key={s.day} className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+                    <div className="flex items-center gap-4">
+                      <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-amber-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 font-display font-bold">{s.day.slice(0,3)}</div>
+                      <div>
+                        <div className="font-semibold text-white text-lg font-display">{s.day}</div>
+                        <div className="text-sm text-slate-400">{s.focus}</div>
+                      </div>
                     </div>
+                    <div className="text-sm font-semibold text-amber-200 bg-amber-400/10 border border-amber-400/20 px-3 py-1.5 rounded-full">{s.duration}</div>
                   </div>
-                  <div className="text-sm font-semibold text-amber-200 bg-amber-400/10 border border-amber-400/20 px-3 py-1.5 rounded-full">{s.duration}</div>
-                </div>
-              ))}
+                ))}
+              </div>
+              <p className="text-xs text-slate-400 mt-5">* Final batch timing is confirmed on WhatsApp based on availability.</p>
+
+              <div className="mt-8 pt-8 border-t border-white/10">
+                <div className="section-kicker">How it works</div>
+                <ol className="space-y-4 text-slate-300">
+                  {[
+                    ["Fill the form", "Share your name, number, level and question."],
+                    ["WhatsApp opens", "Your details are pre-filled in a WhatsApp message to us."],
+                    ["We confirm", "We reply with fee, schedule and next batch details."],
+                  ].map((s, i) => (
+                    <li key={s[0]} className="flex gap-4">
+                      <span className="h-9 w-9 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 text-amber-300 flex items-center justify-center font-display font-bold shrink-0">{i+1}</span>
+                      <div><div className="font-semibold text-white font-display">{s[0]}</div><div className="text-sm mt-1 text-slate-400 leading-relaxed">{s[1]}</div></div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
             </div>
-            <p className="text-xs text-slate-400 mt-5">* Final batch timing is confirmed on WhatsApp based on availability.</p>
-          </div>
-          <div className="card p-8">
-            <div className="section-kicker">How enrollment works</div>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold mb-6">Simple steps to get started</h2>
-            <ol className="space-y-5 text-slate-300">
-              {[
-                ["Message us", "Contact us on WhatsApp or email and tell us your level (beginner/intermediate/advanced)."],
-                ["Confirm your plan", "We confirm the level, fee, schedule, and next available batch."],
-                ["Start learning", "Join structured lessons, chart workshops, and demo/paper-trading practice."],
-              ].map((s, i) => (
-                <li key={s[0]} className="flex gap-4">
-                  <span className="h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 text-amber-300 flex items-center justify-center font-display font-bold shrink-0">{i+1}</span>
-                  <div><div className="font-semibold text-white text-lg font-display">{s[0]}</div><div className="text-sm mt-1 text-slate-400 leading-relaxed">{s[1]}</div></div>
-                </li>
-              ))}
-            </ol>
-            <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8">Message on WhatsApp</a>
+
+            <div id="enroll">
+              <div className="mb-5">
+                <div className="section-kicker">Enroll / Ask a question</div>
+                <h2 className="font-display text-3xl sm:text-4xl font-bold mb-3">Send your details on WhatsApp</h2>
+                <p className="muted leading-relaxed">Fill this form and WhatsApp will open with your details already written. We&rsquo;ll reply with the schedule, fee, and next steps.</p>
+              </div>
+              <EnrollForm />
+            </div>
           </div>
         </div>
       </section>
@@ -484,7 +495,7 @@ export default function Home() {
             <h2 className="font-display text-3xl sm:text-5xl font-bold mb-5 leading-tight">Ready to learn trading the <span className="grad-text-warm">professional way</span>?</h2>
             <p className="text-slate-300 text-lg max-w-2xl mb-8 leading-relaxed">Join Eliza Academy&rsquo;s Trading &amp; Financial Markets Programme. Message us for the latest batch, schedule, and enrollment details.</p>
             <div className="flex flex-wrap gap-4">
-              <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary text-base">Enroll on WhatsApp</a>
+              <a href="#enroll" className="btn-primary text-base">Enroll / Ask on WhatsApp</a>
               <a href={"mailto:" + SITE.email} className="btn-outline text-base">Email Us</a>
             </div>
             <p className="text-xs text-slate-400 mt-6">Educational programme only. No guarantee of trading profits or investment returns.</p>
@@ -513,3 +524,4 @@ export default function Home() {
     </main>
   );
 }
+
