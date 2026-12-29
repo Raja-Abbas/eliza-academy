@@ -1,4 +1,4 @@
-import { SITE } from "@/lib/site";
+﻿import { SITE } from "@/lib/site";
 
 const modules = [
   { title: "1. Introduction to Financial Markets", icon: "01", color: "from-amber-400/20 to-orange-500/10", items: ["Understanding financial markets", "Cryptocurrency, Forex and stock indices", "Exchanges, brokers and trading platforms", "Market participants and liquidity", "Trading terminology and basic concepts"] },
@@ -96,28 +96,28 @@ export default function Home() {
         </div>
       </header>
 
-      <section id="home" className="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+      <section id="home" className="relative pt-10 pb-14 sm:pt-14 sm:pb-20 overflow-hidden">
         <div className="absolute inset-0 grid-bg opacity-60" />
         <div className="glow anim-pulse-glow" style={{width:520,height:520,top:-80,left:-60,background:"rgba(251,191,36,.35)"}} />
         <div className="glow anim-pulse-glow" style={{width:420,height:420,top:120,right:-40,background:"rgba(56,189,248,.28)",animationDelay:"1.5s"}} />
         <div className="glow anim-pulse-glow" style={{width:340,height:340,bottom:0,left:"35%",background:"rgba(167,139,250,.22)",animationDelay:"3s"}} />
         <div className="container-shell relative">
-          <div className="grid lg:grid-cols-2 gap-10 xl:gap-14 items-center">
+          <div className="grid lg:grid-cols-2 gap-10 xl:gap-14 items-start">
             <div>
-              <div className="anim-rise inline-flex items-center gap-2 rounded-full border border-amber-400/25 bg-amber-400/10 px-4 py-2 text-xs font-semibold text-amber-200 mb-6">
+              <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/25 bg-amber-400/10 px-4 py-2 text-xs font-semibold text-amber-200 mb-6">
                 <span className="dot dot-amber" /> Beginner-friendly trading education &bull; No real money required
               </div>
-              <h1 className="anim-rise-d1 font-display text-4xl sm:text-5xl xl:text-[4.2rem] font-extrabold tracking-tight leading-[1.03]">
+              <h1 className="font-display text-4xl sm:text-5xl xl:text-[4.2rem] font-extrabold tracking-tight leading-[1.03]">
                 Master Trading & <span className="grad-text">Financial Markets</span> with Confidence
               </h1>
-              <p className="anim-rise-d2 mt-6 text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
+              <p className="mt-6 text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
                 Learn crypto, Forex &amp; stock indices through practical chart lessons, real strategy building, and risk-first discipline ? guided by a professional instructor.
               </p>
-              <div className="anim-rise-d3 mt-8 flex flex-wrap gap-4">
+              <div className="mt-8 flex flex-wrap gap-4">
                 <a href={SITE.whatsapp} className="btn-primary text-base">Join the Programme <span aria-hidden="true" className="ml-2">?</span></a>
                 <a href="#program" className="btn-outline text-base">Explore Curriculum</a>
               </div>
-              <div className="anim-rise-d4 mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
+              <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
                 {["Practical chart analysis","Paper trading included","Risk management focus"].map((t) => (
                   <div key={t} className="flex items-center gap-2"><span className="text-emerald-400">?</span><span>{t}</span></div>
                 ))}
@@ -132,8 +132,8 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="relative anim-float2">
-              <div className="hero-img-wrap aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5]">
+            <div className="relative">
+              <div className="hero-img-wrap aspect-[4/3] lg:aspect-[5/4]">
                 <img src={IMGS.hero} alt="Trading charts and financial market analysis on screen" className="img-cover" loading="eager" fetchPriority="high" />
                 <div className="absolute left-4 right-4 bottom-4 z-10 card p-4 sm:p-5">
                   <div className="flex items-center justify-between gap-4">
@@ -145,23 +145,9 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="floating-badge anim-float hidden sm:block" style={{top:"6%",right:"-2%"}}>
-                <div className="flex items-center gap-3">
-                  <span className="dot" />
-                  <div>
-                    <div className="text-xs text-slate-400">Market focus</div>
-                    <div className="font-semibold text-white text-sm">Crypto ? Forex ? Indices</div>
-                  </div>
-                </div>
-              </div>
-              <div className="floating-badge anim-float-delay hidden sm:block" style={{bottom:"18%",left:"-4%"}}>
-                <div className="flex items-center gap-3">
-                  <span className="dot dot-sky" />
-                  <div>
-                    <div className="text-xs text-slate-400">Learning mode</div>
-                    <div className="font-semibold text-white text-sm">Paper Trading Practice</div>
-                  </div>
-                </div>
+              <div className="mt-4 grid grid-cols-2 gap-3">
+                <div className="card px-4 py-3 flex items-center gap-3"><span className="dot" /><div><div className="text-[11px] text-slate-400">Market focus</div><div className="text-sm font-semibold text-white">Crypto ? Forex ? Indices</div></div></div>
+                <div className="card px-4 py-3 flex items-center gap-3"><span className="dot dot-sky" /><div><div className="text-[11px] text-slate-400">Learning mode</div><div className="text-sm font-semibold text-white">Paper Trading Practice</div></div></div>
               </div>
             </div>
           </div>
@@ -182,21 +168,20 @@ export default function Home() {
         <div className="container-shell">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-r from-amber-400/10 via-sky-400/10 to-violet-400/10 rounded-[2rem] blur-2xl" />
-              <div className="relative grid grid-cols-2 gap-4">
-                <div className="space-y-4">
-                  <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/5]"><img src={IMGS.chart} alt="Candlestick trading chart close up" className="img-cover" loading="lazy" /></div>
-                  <div className="card p-5">
-                    <div className="text-amber-300 font-display font-bold text-2xl">Risk First</div>
-                    <p className="text-sm text-slate-400 mt-2">Protect capital before pursuing returns.</p>
-                  </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/5]">
+                  <img src={IMGS.chart} alt="Candlestick trading chart close up" className="img-cover" loading="lazy" />
                 </div>
-                <div className="space-y-4 pt-8">
-                  <div className="card p-5 bg-gradient-to-br from-amber-400/10 to-transparent">
-                    <div className="text-sky-300 font-display font-bold text-2xl">Real Skills</div>
-                    <p className="text-sm text-slate-400 mt-2">Charts, structure, strategy &amp; discipline.</p>
-                  </div>
-                  <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/5]"><img src={IMGS.laptop} alt="Trading analytics dashboard on laptop" className="img-cover" loading="lazy" /></div>
+                <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/5]">
+                  <img src={IMGS.laptop} alt="Trading analytics dashboard on laptop" className="img-cover" loading="lazy" />
+                </div>
+                <div className="card p-5">
+                  <div className="text-amber-300 font-display font-bold text-2xl">Risk First</div>
+                  <p className="text-sm text-slate-400 mt-2">Protect capital before pursuing returns.</p>
+                </div>
+                <div className="card p-5 bg-gradient-to-br from-sky-400/10 to-transparent">
+                  <div className="text-sky-300 font-display font-bold text-2xl">Real Skills</div>
+                  <p className="text-sm text-slate-400 mt-2">Charts, structure, strategy &amp; discipline.</p>
                 </div>
               </div>
             </div>
@@ -249,7 +234,7 @@ export default function Home() {
       <section className="section border-t border-white/10 relative overflow-hidden">
         <div className="container-shell">
           <div className="grid lg:grid-cols-2 gap-8 items-stretch">
-            <div className="card overflow-hidden relative min-h-[340px]">
+            <div className="card overflow-hidden relative min-h-[320px]">
               <img src={IMGS.market} alt="Stock market charts and financial data" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#070b14] via-[#070b14]/55 to-[#070b14]/10" />
               <div className="relative z-10 p-8 h-full flex flex-col justify-end">
@@ -460,3 +445,5 @@ export default function Home() {
     </main>
   );
 }
+
+
