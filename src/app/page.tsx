@@ -439,7 +439,7 @@ export default function Home() {
             <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
             <a href={SITE.whatsapp} className="hover:text-amber-300 transition">WhatsApp</a>
           </div>
-          <div className="text-sm text-slate-500">? {new Date().getFullYear()} Eliza Academy. Educational purposes only.</div>
+          <div className="text-sm text-slate-500">© {new Date().getFullYear()} Eliza Academy. Educational purposes only.</div>
         </div>
       </footer>
     </main>
