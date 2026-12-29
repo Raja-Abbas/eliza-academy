@@ -86,7 +86,7 @@ export default function Home() {
       name: "Trading & Financial Markets Programme",
       description: SITE.description,
       provider: { "@type": "Organization", name: SITE.name, url: SITE.url },
-      instructor: { "@type": "Person", name: "Elizabeth C.J. Walker", jobTitle: "Founder & Lead Trading Instructor" },
+      instructor: { "@type": "Person", name: "Elizabeth C.J. Walker", jobTitle: "Founder & Lead Trading Instructor", worksFor: { "@type": "Organization", name: SITE.name }, knowsAbout: ["Technical analysis","Cryptocurrency trading","Forex trading","Stock indices","Price action","TradingView","Risk management","Trading psychology","Opening Range Breakout"], description: "Trading educator specialising in practical chart analysis, technical analysis, and structured trading education for beginners to advanced learners." },
       educationalLevel: "Beginner to Advanced",
       areaServed: areaServed,
       inLanguage: "en",
@@ -473,7 +473,7 @@ export default function Home() {
               <h3 className="font-display text-xl font-semibold mb-4 text-white">Teaching philosophy</h3>
               <ul className="space-y-3 text-slate-200">
                 {["Understand the market before risking capital.","Develop a strategy before executing a trade.","Protect your capital before pursuing returns."].map((p) => (
-                  <li key={p} className="flex gap-3"><span className="text-amber-400"><ArrowRightIcon className="w-4 h-4" /></span><span>{p}</span></li>
+                  <li key={p} className="flex gap-3"><span className="text-amber-400 mt-0.5"><ArrowRightIcon className="w-4 h-4" /></span><span>{p}</span></li>
                 ))}
               </ul>
             </div>
@@ -484,6 +484,24 @@ export default function Home() {
                   <span key={a} className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-slate-200">{a}</span>
                 ))}
               </div>
+            </div>
+            <div className="card p-7">
+              <h3 className="font-display text-xl font-semibold mb-4 text-white">What you learn with Elizabeth</h3>
+              <ul className="space-y-3 text-slate-300 text-sm">
+                {[
+                  "Step-by-step trading education for beginners to advanced learners in Pakistan",
+                  "Live-style chart reading on TradingView for crypto, Forex and stock indices",
+                  "Practical ORB, breakout/retest and price-action strategy building",
+                  "Risk management, position sizing and trading journal discipline",
+                  "Personal trading plan with responsible, no-hype guidance",
+                ].map((p) => (
+                  <li key={p} className="flex gap-3"><span className="text-emerald-400 mt-0.5"><CheckIcon className="w-4 h-4" /></span><span>{p}</span></li>
+                ))}
+              </ul>
+            </div>
+            <div className="card p-6 bg-gradient-to-r from-amber-400/10 to-sky-400/10 border-amber-400/20">
+              <p className="text-sm text-slate-200 mb-4"><span className="text-amber-300 font-semibold">Learn directly with Elizabeth Walker.</span> Get course guidance, schedule, and the right level for you on WhatsApp.</p>
+              <a href="#enroll" className="btn-primary !py-3 !px-5">Enroll with Elizabeth</a>
             </div>
           </div>
         </div>
