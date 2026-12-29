@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "swing trading course beginners","financial literacy and trading course","online trading classes for beginners","join trading course",
     "enroll in trading course","buy trading course online","trading coaching program","personal trading plan course",
     "capital preservation trading course","trading workshop online","backtesting trading strategies course","cryptocurrency market fundamentals course",
-    "Eliza Academy trading course","trading education program"
+    "Eliza Academy trading course","trading education program","trading course fees in Pakistan","trading course price Pakistan","crypto trading course PKR","forex trading course Pakistan","stock trading course Pakistan","TradingView course Pakistan","MetaTrader 5 training","trading classes schedule","beginner to advanced trading program","3 level trading course"
   ],
   alternates: { canonical: "/" },
   openGraph: { title: SITE.title, description: SITE.description, url: SITE.url, siteName: SITE.name, type: "website", locale: "en_US" },

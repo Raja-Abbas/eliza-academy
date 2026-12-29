@@ -1,13 +1,28 @@
-﻿import { SITE } from "@/lib/site";
+import { SITE } from "@/lib/site";
 
-const modules = [
-  { title: "1. Introduction to Financial Markets", icon: "01", color: "from-amber-400/20 to-orange-500/10", items: ["Understanding financial markets", "Cryptocurrency, Forex and stock indices", "Exchanges, brokers and trading platforms", "Market participants and liquidity", "Trading terminology and basic concepts"] },
-  { title: "2. Understanding Charts", icon: "02", color: "from-sky-400/20 to-cyan-500/10", items: ["Candlestick formations", "Support and resistance", "Market trends and price movements", "Timeframes and chart analysis", "TradingView introduction"] },
-  { title: "3. Technical Analysis", icon: "03", color: "from-violet-400/20 to-fuchsia-500/10", items: ["Trend identification", "Breakouts and breakdowns", "Retests and rejection zones", "Moving averages", "RSI and momentum indicators", "Volume analysis", "Market structure"] },
-  { title: "4. Trading Strategies", icon: "04", color: "from-emerald-400/20 to-teal-500/10", items: ["Opening Range Breakout (ORB)", "Breakout and retest strategies", "Support and resistance trading", "Trend-following approaches", "Entry and exit planning", "Strategy testing and evaluation"] },
-  { title: "5. Risk Management", icon: "05", color: "from-rose-400/20 to-pink-500/10", items: ["Understanding risk versus reward", "Stop-loss and take-profit planning", "Position sizing", "Leverage and margin risks", "Capital preservation", "Trading journals and performance tracking"] },
-  { title: "6. Trading Psychology", icon: "06", color: "from-amber-400/20 to-yellow-500/10", items: ["Emotional discipline", "Fear and greed", "Patience and consistency", "Avoiding revenge trading", "Managing losing trades", "Developing a trading routine"] },
-  { title: "7. Practical Trading Workshop", icon: "07", color: "from-sky-400/20 to-indigo-500/10", items: ["Live chart demonstrations", "Market scenario analysis", "Paper trading and simulated exercises", "Backtesting trading strategies", "Trade reviews", "Developing a personal trading plan"] },
+const levels = [
+  { level: "Level 1", name: "Trading Fundamentals", badge: "Beginner", duration: "4 weeks", classes: "8 classes", color: "from-emerald-400/20 to-teal-500/10", accent: "text-emerald-300", items: ["Financial market basics","Trading terminology","Candlesticks and chart reading","Support and resistance","TradingView introduction"] },
+  { level: "Level 2", name: "Technical Analysis", badge: "Intermediate", duration: "6 weeks", classes: "12 classes", color: "from-sky-400/20 to-indigo-500/10", accent: "text-sky-300", items: ["Market structure","Trend analysis","EMA and RSI","Volume analysis","Breakouts and retests","Opening Range Breakout (ORB)","Strategy development"] },
+  { level: "Level 3", name: "Advanced Trading & Strategy Development", badge: "Advanced", duration: "6 weeks", classes: "12 classes", color: "from-amber-400/20 to-orange-500/10", accent: "text-amber-300", items: ["Advanced market structure","Multi-timeframe analysis","Liquidity concepts","Risk and position sizing","Backtesting","Trading psychology","Personal trading plan"] },
+];
+
+const tools = [
+  { name: "TradingView", desc: "Chart analysis, indicators and technical studies for practical market reading.", tag: "Charts" },
+  { name: "MetaTrader 5", desc: "Forex and supported market analysis with demo trading practice.", tag: "Demo Trading" },
+  { name: "Binance", desc: "Cryptocurrency market education and platform demonstrations.", tag: "Crypto" },
+  { name: "Trading Journal", desc: "Record trades, evaluate strategies and measure performance over time.", tag: "Performance" },
+];
+
+const pricing = [
+  { name: "Trading Fundamentals", level: "Level 1", duration: "4 weeks", classes: "8 classes", fee: "Rs. 8,000", featured: false },
+  { name: "Technical Analysis", level: "Level 2", duration: "6 weeks", classes: "12 classes", fee: "Rs. 15,000", featured: false },
+  { name: "Advanced Trading", level: "Level 3", duration: "6 weeks", classes: "12 classes", fee: "Rs. 20,000", featured: false },
+  { name: "Complete Trading Programme", level: "All Levels", duration: "16 weeks", classes: "32 classes", fee: "Rs. 38,000", featured: true, note: "Best value - full beginner to advanced path" },
+];
+
+const schedule = [
+  { day: "Tuesday", focus: "Theory and chart analysis", duration: "90 min" },
+  { day: "Thursday", focus: "Practical trading workshop", duration: "90 min" },
 ];
 
 const whoFor = [
@@ -29,30 +44,18 @@ const outcomes = [
   "Build a structured trading plan",
 ];
 
-const areas = [
-  "Cryptocurrency market fundamentals","Technical analysis and price action","Candlestick patterns","EMA and RSI indicators",
-  "Market structure and trend identification","15-Minute ORB strategy","Five-minute breakout and retest confirmation",
-  "Risk management and position sizing","Trading psychology","TradingView and trading journals",
-];
-
 const faqs = [
-  { q: "Is this trading course for beginners?", a: "Yes. The programme is designed for complete beginners and also for learners who have some experience and want structured trading education." },
-  { q: "Do I need to trade with real money?", a: "No. Students are not required to trade with real money as part of learning. The programme includes paper trading and simulated exercises." },
+  { q: "Is this trading course for beginners?", a: "Yes. Level 1 starts from the basics and is designed for complete beginners. You can progress to Level 2 and Level 3 as your skills grow." },
+  { q: "Do I need to trade with real money?", a: "No. Students are not required to trade with real money. Learning includes demo/practice environments and paper-trading style exercises." },
   { q: "Does this course guarantee profits?", a: "No. This is an educational programme, not a guarantee of trading profits or investment returns. The focus is on knowledge, discipline, risk management, and responsible decision-making." },
   { q: "What markets are covered?", a: "The programme covers financial market fundamentals including cryptocurrency, Forex, and stock indices, with practical chart analysis and strategy development." },
-  { q: "How do I enroll or buy the course?", a: "Click Enroll / Enquire to contact us on WhatsApp or email. We'll share the schedule, fee, and next steps." },
-  { q: "Will I learn TradingView and chart analysis?", a: "Yes. The curriculum includes chart reading, candlestick formations, TradingView introduction, indicators, market structure, and practical analysis." },
-  { q: "Is there practical training?", a: "Yes. The workshop includes live chart demonstrations, market scenario analysis, paper trading, backtesting, trade reviews, and building a personal trading plan." },
+  { q: "What is the class schedule?", a: "The planned schedule is two evenings per week: Tuesday (Theory and chart analysis, 90 min) and Thursday (Practical trading workshop, 90 min). Contact us to confirm the next batch timing." },
+  { q: "Which software/tools will I learn?", a: "Students learn practical tools including TradingView for chart analysis, MetaTrader 5 for demo trading practice, Binance for crypto market education/demonstrations, and a trading journal for performance tracking." },
+  { q: "How do I enroll?", a: "Message us on WhatsApp or email with the level/program you want. We will confirm the schedule, fee, and enrollment steps." },
   { q: "Who is the instructor?", a: "The programme is led by Elizabeth C.J. Walker, Founder & Lead Trading Instructor at Eliza Academy, specialising in practical trading education and technical chart analysis." },
 ];
 
-const plans = [
-  { name: "Starter", badge: "Best for beginners", price: "Contact for fee", points: ["Full curriculum access", "Structured lessons", "Chart analysis basics", "Risk management foundation", "Paper trading guidance"], cta: "Ask about Starter" },
-  { name: "Pro Trader", badge: "Most popular", price: "Contact for fee", points: ["Everything in Starter", "Strategy workshops", "Live chart demonstrations", "Backtesting practice", "Personal trading plan review"], cta: "Ask about Pro", featured: true },
-  { name: "Mentorship", badge: "Guided support", price: "Contact for fee", points: ["Everything in Pro", "More guided feedback", "Trade review support", "Discipline & routine coaching", "Enrollment guidance on WhatsApp"], cta: "Ask about Mentorship" },
-];
-
-const ticker = ["Crypto", "Forex", "Stock Indices", "Price Action", "Risk Management", "Trading Psychology", "TradingView", "ORB Strategy", "Candlesticks", "Paper Trading"];
+const ticker = ["Crypto", "Forex", "Stock Indices", "Price Action", "Risk Management", "Trading Psychology", "TradingView", "MetaTrader 5", "ORB Strategy", "Paper Trading"];
 
 const IMGS = {
   hero: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80",
@@ -62,12 +65,27 @@ const IMGS = {
   market: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
 };
 
-
 export default function Home() {
   const schemas = [
     { "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: SITE.url, email: SITE.email, description: SITE.description },
     { "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: SITE.url, inLanguage: "en", potentialAction: { "@type": "ContactAction", target: SITE.whatsapp, name: "Enroll or enquire" } },
-    { "@context": "https://schema.org", "@type": "Course", name: "Trading & Financial Markets Programme", description: SITE.description, provider: { "@type": "Organization", name: SITE.name, url: SITE.url }, instructor: { "@type": "Person", name: "Elizabeth C.J. Walker", jobTitle: "Founder & Lead Trading Instructor" }, educationalLevel: "Beginner to Intermediate", inLanguage: "en", url: SITE.url, teaches: ["Technical analysis","Risk management","Trading psychology","Cryptocurrency market fundamentals","Forex basics","Stock indices basics","TradingView chart analysis"], hasCourseInstance: { "@type": "CourseInstance", courseMode: ["online","onsite"], name: "Eliza Academy Trading Programme" } },
+    {
+      "@context": "https://schema.org", "@type": "Course",
+      name: "Trading & Financial Markets Programme",
+      description: SITE.description,
+      provider: { "@type": "Organization", name: SITE.name, url: SITE.url },
+      instructor: { "@type": "Person", name: "Elizabeth C.J. Walker", jobTitle: "Founder & Lead Trading Instructor" },
+      educationalLevel: "Beginner to Advanced",
+      inLanguage: "en",
+      url: SITE.url,
+      teaches: ["Trading fundamentals","Technical analysis","Risk management","Trading psychology","TradingView","MetaTrader 5","Cryptocurrency market basics","Forex basics","Stock indices basics"],
+      hasCourseInstance: [
+        { "@type": "CourseInstance", name: "Level 1 - Trading Fundamentals", courseMode: ["online","onsite"] },
+        { "@type": "CourseInstance", name: "Level 2 - Technical Analysis", courseMode: ["online","onsite"] },
+        { "@type": "CourseInstance", name: "Level 3 - Advanced Trading & Strategy Development", courseMode: ["online","onsite"] },
+      ],
+      offers: pricing.map((p) => ({ "@type": "Offer", name: p.name, price: p.fee.replace(/[^0-9]/g, ""), priceCurrency: "PKR", category: p.level, availability: "https://schema.org/InStock", url: SITE.url })),
+    },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE.url }] },
   ];
@@ -76,20 +94,20 @@ export default function Home() {
     <main className="overflow-x-hidden">
       {schemas.map((s, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />)}
 
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-[#070b14]/75 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-[#070b14]/80 backdrop-blur-xl">
         <div className="container-shell h-[72px] flex items-center justify-between gap-4">
           <a href="#home" className="flex items-center gap-3">
             <div className="h-11 w-11 rounded-2xl bg-gradient-to-br from-amber-300 via-amber-400 to-orange-500 text-slate-950 font-extrabold flex items-center justify-center shadow-lg shadow-amber-500/20">EA</div>
             <div>
               <div className="font-display font-bold leading-none text-white tracking-tight text-lg">Eliza Academy</div>
-              <div className="text-[11px] text-slate-400 mt-1 tracking-wide">TRADING & FINANCIAL MARKETS</div>
+              <div className="text-[11px] text-slate-400 mt-1 tracking-wide">TRADING &amp; FINANCIAL MARKETS</div>
             </div>
           </a>
           <nav className="hidden lg:flex items-center gap-6 text-sm text-slate-300">
-            <a href="#program" className="hover:text-amber-300 transition">Curriculum</a>
-            <a href="#why" className="hover:text-amber-300 transition">Why Us</a>
-            <a href="#pricing" className="hover:text-amber-300 transition">Plans</a>
-            <a href="#instructor" className="hover:text-amber-300 transition">Instructor</a>
+            <a href="#program" className="hover:text-amber-300 transition">Program</a>
+            <a href="#pricing" className="hover:text-amber-300 transition">Fees</a>
+            <a href="#tools" className="hover:text-amber-300 transition">Tools</a>
+            <a href="#schedule" className="hover:text-amber-300 transition">Schedule</a>
             <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
           </nav>
           <a href={SITE.whatsapp} className="btn-primary !px-5 !py-3">Enroll Now</a>
@@ -105,25 +123,25 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-10 xl:gap-14 items-start">
             <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/25 bg-amber-400/10 px-4 py-2 text-xs font-semibold text-amber-200 mb-6">
-                <span className="dot dot-amber" /> Beginner-friendly trading education &bull; No real money required
+                <span className="dot dot-amber" /> 3-Level Trading Program &bull; Beginner to Advanced
               </div>
               <h1 className="font-display text-4xl sm:text-5xl xl:text-[4.2rem] font-extrabold tracking-tight leading-[1.03]">
-                Master Trading & <span className="grad-text">Financial Markets</span> with Confidence
+                Master Trading &amp; <span className="grad-text">Financial Markets</span> with Confidence
               </h1>
               <p className="mt-6 text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
-                Learn crypto, Forex &amp; stock indices through practical chart lessons, real strategy building, and risk-first discipline &mdash; guided by a professional instructor.
+                Learn crypto, Forex &amp; stock indices through a structured 3-level programme &mdash; from fundamentals to advanced strategy development, with real chart practice and risk-first discipline.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href={SITE.whatsapp} className="btn-primary text-base">Join the Programme <span aria-hidden="true" className="ml-2">&rarr;</span></a>
-                <a href="#program" className="btn-outline text-base">Explore Curriculum</a>
+                <a href={SITE.whatsapp} className="btn-primary text-base">Enroll Now <span aria-hidden="true" className="ml-2">&rarr;</span></a>
+                <a href="#pricing" className="btn-outline text-base">View Fees</a>
               </div>
               <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
-                {["Practical chart analysis","Paper trading included","Risk management focus"].map((t) => (
+                {["3 progressive levels","Practical chart workshops","Demo/paper trading - no real money required"].map((t) => (
                   <div key={t} className="flex items-center gap-2"><span className="text-emerald-400">&#10003;</span><span>{t}</span></div>
                 ))}
               </div>
               <div className="mt-10 grid grid-cols-3 gap-4 max-w-lg">
-                {[["7+","Core modules"],["100%","Practical focus"],["1:1","Guided mindset"]].map(([v,l]) => (
+                {[["3","Levels"],["16","Weeks (full program)"],["32","Classes total"]].map(([v,l]) => (
                   <div key={l} className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-4">
                     <div className="stat-value">{v}</div>
                     <div className="text-xs text-slate-400 mt-2 leading-snug">{l}</div>
@@ -138,8 +156,8 @@ export default function Home() {
                 <div className="absolute left-4 right-4 bottom-4 z-10 card p-4 sm:p-5">
                   <div className="flex items-center justify-between gap-4">
                     <div>
-                      <div className="text-xs text-amber-300 font-semibold mb-1">LIVE-STYLE LEARNING</div>
-                      <div className="font-display font-bold text-white text-lg">Chart Analysis &bull; Strategy &bull; Discipline</div>
+                      <div className="text-xs text-amber-300 font-semibold mb-1">STRUCTURED LEARNING PATH</div>
+                      <div className="font-display font-bold text-white text-lg">Fundamentals &rarr; Analysis &rarr; Strategy</div>
                     </div>
                     <div className="hidden sm:flex h-12 w-12 rounded-full bg-emerald-400/15 border border-emerald-400/30 items-center justify-center text-emerald-300 text-xl">&#8599;</div>
                   </div>
@@ -147,7 +165,7 @@ export default function Home() {
               </div>
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <div className="card px-4 py-3 flex items-center gap-3"><span className="dot" /><div><div className="text-[11px] text-slate-400">Market focus</div><div className="text-sm font-semibold text-white">Crypto &bull; Forex &bull; Indices</div></div></div>
-                <div className="card px-4 py-3 flex items-center gap-3"><span className="dot dot-sky" /><div><div className="text-[11px] text-slate-400">Learning mode</div><div className="text-sm font-semibold text-white">Paper Trading Practice</div></div></div>
+                <div className="card px-4 py-3 flex items-center gap-3"><span className="dot dot-sky" /><div><div className="text-[11px] text-slate-400">Practice</div><div className="text-sm font-semibold text-white">Demo / Paper Trading</div></div></div>
               </div>
             </div>
           </div>
@@ -164,7 +182,142 @@ export default function Home() {
         </div>
       </div>
 
-      <section id="why" className="section relative">
+      <section id="program" className="section relative border-t border-white/10 bg-[#0a1020] overflow-hidden">
+        <div className="glow" style={{width:420,height:420,top:40,right:0,background:"rgba(56,189,248,.18)"}} />
+        <div className="glow" style={{width:320,height:320,bottom:40,left:0,background:"rgba(251,191,36,.12)"}} />
+        <div className="container-shell relative">
+          <div className="max-w-3xl mb-12">
+            <div className="section-kicker">Program Structure</div>
+            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-5">A 3-level path so you <span className="grad-text">progress properly</span></h2>
+            <p className="muted text-lg leading-relaxed">Instead of trying to learn everything at once, the programme is divided into three levels. Start from fundamentals, build technical analysis skills, then move to advanced strategy development.</p>
+          </div>
+          <div className="grid lg:grid-cols-3 gap-6">
+            {levels.map((lv) => (
+              <div key={lv.level} className={"card card-hover p-7 bg-gradient-to-br " + lv.color + " flex flex-col"}>
+                <div className="flex items-center justify-between gap-3 mb-4">
+                  <span className={"text-xs font-bold tracking-widest uppercase " + lv.accent}>{lv.level}</span>
+                  <span className="text-[11px] px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/10">{lv.badge}</span>
+                </div>
+                <h3 className="font-display text-2xl font-bold text-white mb-2">{lv.name}</h3>
+                <div className="flex flex-wrap gap-3 text-xs text-slate-300 mb-5">
+                  <span className="px-3 py-1 rounded-full bg-black/20 border border-white/10">{lv.duration}</span>
+                  <span className="px-3 py-1 rounded-full bg-black/20 border border-white/10">{lv.classes}</span>
+                </div>
+                <ul className="space-y-2.5 text-sm text-slate-300 flex-1">
+                  {lv.items.map((it) => <li key={it} className="flex gap-2.5"><span className="text-amber-400 mt-0.5">&#9656;</span><span>{it}</span></li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-slate-400 mt-6">* Schedule and batch availability are confirmed on WhatsApp before enrollment.</p>
+        </div>
+      </section>
+
+      <section id="tools" className="section border-t border-white/10">
+        <div className="container-shell">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <div className="section-kicker">Practical software &amp; tools</div>
+              <h2 className="font-display text-3xl sm:text-5xl font-bold mb-5">Learn with real <span className="grad-text-warm">trading tools</span></h2>
+              <p className="muted text-lg leading-relaxed mb-8">Students learn to use actual charting and practice platforms so the concepts are not just theory. The focus is education, analysis, and safe practice.</p>
+              <div className="grid sm:grid-cols-2 gap-4">
+                {tools.map((t) => (
+                  <div key={t.name} className="card card-hover p-5">
+                    <div className="flex items-center justify-between gap-3 mb-3">
+                      <h3 className="font-display font-semibold text-white text-lg">{t.name}</h3>
+                      <span className="text-[10px] px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-200 border border-amber-400/20">{t.tag}</span>
+                    </div>
+                    <p className="text-sm text-slate-400 leading-relaxed">{t.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="relative">
+              <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/3]">
+                <img src={IMGS.laptop} alt="Trading analytics dashboard and charts on laptop" className="img-cover" loading="lazy" />
+              </div>
+              <div className="mt-4 grid grid-cols-2 gap-4">
+                <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/3]"><img src={IMGS.chart} alt="Candlestick chart analysis" className="img-cover" loading="lazy" /></div>
+                <div className="card p-5 flex flex-col justify-center">
+                  <div className="text-amber-300 font-display font-bold text-xl">Practice-first</div>
+                  <p className="text-sm text-slate-400 mt-2 leading-relaxed">Charts, demo environments, and journaling &mdash; no real money required.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" className="section border-t border-white/10 bg-[#0a1020] relative overflow-hidden">
+        <div className="glow anim-pulse-glow" style={{width:360,height:360,top:80,left:"20%",background:"rgba(251,191,36,.14)"}} />
+        <div className="container-shell relative">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <div className="section-kicker justify-center before:hidden"><span className="inline-block w-7 h-[2px] rounded-full bg-gradient-to-r from-amber-400 to-sky-400 mr-2" />Course Fees<span className="inline-block w-7 h-[2px] rounded-full bg-gradient-to-r from-sky-400 to-violet-400 ml-2" /></div>
+            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-4">Simple, transparent <span className="grad-text">pricing</span></h2>
+            <p className="muted text-lg">Choose a single level or take the complete programme for the best value. Fees in Pakistani Rupees (PKR).</p>
+          </div>
+          <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+            {pricing.map((p) => (
+              <div key={p.name} className={"card card-hover p-7 flex flex-col " + (p.featured ? "border-amber-400/40 bg-gradient-to-b from-amber-400/10 to-white/[0.03] ring-glow relative" : "")}>
+                {p.featured && <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-amber-400 to-orange-400 text-slate-950 text-xs font-extrabold tracking-wide shadow-lg">BEST VALUE</div>}
+                <div className="text-xs font-bold tracking-widest uppercase text-amber-300 mb-2">{p.level}</div>
+                <h3 className="text-xl font-display font-bold text-white mb-3">{p.name}</h3>
+                <div className="text-3xl font-extrabold grad-text-warm mb-1">{p.fee}</div>
+                <p className="text-sm text-slate-400 mb-5">{p.duration} &bull; {p.classes}</p>
+                {p.note && <p className="text-xs text-emerald-300 mb-5">{p.note}</p>}
+                <div className="mt-auto">
+                  <a href={SITE.whatsapp} className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>Enroll Now</a>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-slate-400 mt-6 text-center">Educational programme only. No guarantee of trading profits or investment returns. No real-money trading required.</p>
+        </div>
+      </section>
+
+      <section id="schedule" className="section border-t border-white/10">
+        <div className="container-shell grid lg:grid-cols-2 gap-8 items-start">
+          <div className="card p-8">
+            <div className="section-kicker">Teaching schedule</div>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">Two focused evenings per week</h2>
+            <p className="muted mb-6 leading-relaxed">The planned weekly structure balances theory with hands-on practice so students can learn, apply, and improve consistently.</p>
+            <div className="space-y-4">
+              {schedule.map((s) => (
+                <div key={s.day} className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+                  <div className="flex items-center gap-4">
+                    <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-amber-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 font-display font-bold">{s.day.slice(0,3)}</div>
+                    <div>
+                      <div className="font-semibold text-white text-lg font-display">{s.day}</div>
+                      <div className="text-sm text-slate-400">{s.focus}</div>
+                    </div>
+                  </div>
+                  <div className="text-sm font-semibold text-amber-200 bg-amber-400/10 border border-amber-400/20 px-3 py-1.5 rounded-full">{s.duration}</div>
+                </div>
+              ))}
+            </div>
+            <p className="text-xs text-slate-400 mt-5">* Final batch timing is confirmed on WhatsApp based on availability.</p>
+          </div>
+          <div className="card p-8">
+            <div className="section-kicker">How enrollment works</div>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold mb-6">Simple steps to get started</h2>
+            <ol className="space-y-5 text-slate-300">
+              {[
+                ["Message us", "Contact us on WhatsApp or email and tell us your level (beginner/intermediate/advanced)."],
+                ["Confirm your plan", "We confirm the level, fee, schedule, and next available batch."],
+                ["Start learning", "Join structured lessons, chart workshops, and demo/paper-trading practice."],
+              ].map((s, i) => (
+                <li key={s[0]} className="flex gap-4">
+                  <span className="h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 text-amber-300 flex items-center justify-center font-display font-bold shrink-0">{i+1}</span>
+                  <div><div className="font-semibold text-white text-lg font-display">{s[0]}</div><div className="text-sm mt-1 text-slate-400 leading-relaxed">{s[1]}</div></div>
+                </li>
+              ))}
+            </ol>
+            <a href={SITE.whatsapp} className="btn-primary mt-8">Message on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="why" className="section border-t border-white/10 bg-[#0a1020]">
         <div className="container-shell">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <div className="relative">
@@ -173,7 +326,7 @@ export default function Home() {
                   <img src={IMGS.chart} alt="Candlestick trading chart close up" className="img-cover" loading="lazy" />
                 </div>
                 <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/5]">
-                  <img src={IMGS.laptop} alt="Trading analytics dashboard on laptop" className="img-cover" loading="lazy" />
+                  <img src={IMGS.market} alt="Stock market data and charts" className="img-cover" loading="lazy" />
                 </div>
                 <div className="card p-5">
                   <div className="text-amber-300 font-display font-bold text-2xl">Risk First</div>
@@ -187,12 +340,12 @@ export default function Home() {
             </div>
             <div>
               <div className="section-kicker">Why Eliza Academy</div>
-              <h2 className="font-display text-3xl sm:text-5xl font-bold leading-tight mb-6">A professional trading course built for <span className="grad-text-warm">real understanding</span></h2>
-              <p className="muted text-lg leading-relaxed mb-6">Most beginners get lost in random indicators and hype. We teach you a structured way to read markets, manage risk, and make disciplined decisions.</p>
+              <h2 className="font-display text-3xl sm:text-5xl font-bold leading-tight mb-6">Built for <span className="grad-text-warm">real understanding</span>, not hype</h2>
+              <p className="muted text-lg leading-relaxed mb-6">Most beginners get lost in random indicators and hype. We teach a structured way to read markets, manage risk, and make disciplined decisions.</p>
               <div className="space-y-4">
                 {[
-                  ["Structured curriculum", "From market basics to strategies, risk, psychology and a personal trading plan."],
-                  ["Practical & visual learning", "Live chart demonstrations, scenarios, backtesting and paper-trading practice."],
+                  ["Structured 3-level path", "Progress from fundamentals to technical analysis to advanced strategy development."],
+                  ["Practical & visual learning", "Live chart demonstrations, scenarios, backtesting and demo/paper-trading practice."],
                   ["Education with integrity", "No profit promises, no hype. Just skills, discipline, and responsible decision-making."],
                 ].map(([t,d]) => (
                   <div key={t} className="flex gap-4 card p-5 card-hover">
@@ -206,110 +359,23 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="program" className="section relative border-t border-white/10 bg-[#0a1020] overflow-hidden">
-        <div className="glow" style={{width:420,height:420,top:40,right:0,background:"rgba(56,189,248,.18)"}} />
-        <div className="glow" style={{width:320,height:320,bottom:40,left:0,background:"rgba(251,191,36,.12)"}} />
-        <div className="container-shell relative">
-          <div className="max-w-3xl mb-12">
-            <div className="section-kicker">Curriculum</div>
-            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-5">What you will <span className="grad-text">learn</span></h2>
-            <p className="muted text-lg leading-relaxed">A structured trading curriculum covering market foundations, charts, technical analysis, strategies, risk management, psychology, and practical workshop exercises.</p>
-          </div>
-          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
-            {modules.map((m) => (
-              <div key={m.title} className={"card card-hover p-6 bg-gradient-to-br " + m.color}>
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-11 w-11 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center font-display font-bold text-amber-300">{m.icon}</div>
-                  <h3 className="font-display font-semibold text-lg text-white leading-snug">{m.title.replace(/^\d+\.\s*/, "")}</h3>
-                </div>
-                <ul className="space-y-2.5 text-sm text-slate-300">
-                  {m.items.map((it) => <li key={it} className="flex gap-2.5"><span className="text-amber-400 mt-0.5">&#9656;</span><span>{it}</span></li>)}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section border-t border-white/10 relative overflow-hidden">
-        <div className="container-shell">
-          <div className="grid lg:grid-cols-2 gap-8 items-stretch">
-            <div className="card overflow-hidden relative min-h-[320px]">
-              <img src={IMGS.market} alt="Stock market charts and financial data" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#070b14] via-[#070b14]/55 to-[#070b14]/10" />
-              <div className="relative z-10 p-8 h-full flex flex-col justify-end">
-                <div className="section-kicker">Practical approach</div>
-                <h2 className="font-display text-3xl sm:text-4xl font-bold mb-3">Learn by seeing the market</h2>
-                <p className="text-slate-200 max-w-xl leading-relaxed">We focus on practical understanding rather than memorising indicators. Analyse charts, identify opportunities, calculate risk, and evaluate your decisions.</p>
-              </div>
-            </div>
-            <div className="card p-8 flex flex-col justify-center">
-              <div className="section-kicker">Who is this for?</div>
-              <h2 className="font-display text-3xl font-bold mb-6">Built for beginners to improving traders</h2>
-              <ul className="space-y-4 text-slate-300">
-                {whoFor.map((x, i) => (
-                  <li key={x} className="flex gap-4 items-start">
-                    <span className="mt-0.5 h-8 w-8 rounded-lg bg-gradient-to-br from-amber-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 text-sm font-bold shrink-0">{i+1}</span>
-                    <span className="pt-1">{x}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="pricing" className="section border-t border-white/10 bg-[#0a1020] relative overflow-hidden">
-        <div className="glow anim-pulse-glow" style={{width:360,height:360,top:80,left:"20%",background:"rgba(251,191,36,.14)"}} />
-        <div className="container-shell relative">
-          <div className="text-center max-w-3xl mx-auto mb-12">
-            <div className="section-kicker justify-center before:hidden"><span className="inline-block w-7 h-[2px] rounded-full bg-gradient-to-r from-amber-400 to-sky-400 mr-2" />Plans &amp; Enrollment<span className="inline-block w-7 h-[2px] rounded-full bg-gradient-to-r from-sky-400 to-violet-400 ml-2" /></div>
-            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-4">Choose your <span className="grad-text">learning plan</span></h2>
-            <p className="muted text-lg">Simple options for beginners and serious learners. Contact us for current fee, schedule, and availability.</p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6 items-stretch">
-            {plans.map((p) => (
-              <div key={p.name} className={"card card-hover p-7 flex flex-col " + (p.featured ? "border-amber-400/40 bg-gradient-to-b from-amber-400/10 to-white/[0.03] ring-glow relative" : "")}>
-                {p.featured && <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-amber-400 to-orange-400 text-slate-950 text-xs font-extrabold tracking-wide shadow-lg">MOST POPULAR</div>}
-                <div className="flex items-center justify-between gap-3 mb-4 mt-1">
-                  <h3 className="text-2xl font-display font-bold text-white">{p.name}</h3>
-                  <span className="text-[11px] px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/10">{p.badge}</span>
-                </div>
-                <div className="text-3xl font-extrabold grad-text-warm mb-2">{p.price}</div>
-                <p className="text-sm text-slate-400 mb-6">Message us on WhatsApp for details.</p>
-                <ul className="space-y-3 text-sm text-slate-200 mb-8 flex-1">
-                  {p.points.map((pt) => <li key={pt} className="flex gap-3"><span className="text-emerald-400 mt-0.5">&#10003;</span><span>{pt}</span></li>)}
-                </ul>
-                <a href={SITE.whatsapp} className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>{p.cta}</a>
-              </div>
-            ))}
-          </div>
-          <p className="text-xs text-slate-400 mt-6 text-center">Educational programme only. No profit guarantees. No real-money trading required.</p>
-        </div>
-      </section>
-
       <section className="section border-t border-white/10">
-        <div className="container-shell grid lg:grid-cols-2 gap-8">
+        <div className="container-shell grid lg:grid-cols-2 gap-8 items-stretch">
           <div className="card p-8">
-            <div className="section-kicker">How enrollment works</div>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold mb-6">Simple steps to get started</h2>
-            <ol className="space-y-5 text-slate-300">
-              {[
-                ["Message us", "Contact us on WhatsApp or email and tell us your level (beginner/intermediate)."],
-                ["Get plan details", "We share schedule, fee, and the right plan for you."],
-                ["Start learning", "Join structured lessons, workshops, and paper-trading practice."],
-              ].map((s, i) => (
-                <li key={s[0]} className="flex gap-4">
-                  <span className="h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 text-amber-300 flex items-center justify-center font-display font-bold shrink-0">{i+1}</span>
-                  <div><div className="font-semibold text-white text-lg font-display">{s[0]}</div><div className="text-sm mt-1 text-slate-400 leading-relaxed">{s[1]}</div></div>
+            <div className="section-kicker">Who is this for?</div>
+            <h2 className="font-display text-3xl font-bold mb-6">Built for beginners to improving traders</h2>
+            <ul className="space-y-4 text-slate-300">
+              {whoFor.map((x, i) => (
+                <li key={x} className="flex gap-4 items-start">
+                  <span className="mt-0.5 h-8 w-8 rounded-lg bg-gradient-to-br from-amber-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 text-sm font-bold shrink-0">{i+1}</span>
+                  <span className="pt-1">{x}</span>
                 </li>
               ))}
-            </ol>
-            <a href={SITE.whatsapp} className="btn-primary mt-8">Message on WhatsApp</a>
+            </ul>
           </div>
-          <div className="rounded-2xl overflow-hidden border border-white/10 relative min-h-[360px]">
+          <div className="card overflow-hidden relative min-h-[320px]">
             <img src={IMGS.mentor} alt="Students learning and collaborating on a laptop" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#070b14] via-[#070b14]/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#070b14] via-[#070b14]/45 to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-8">
               <div className="card p-5 max-w-md">
                 <div className="text-amber-300 font-semibold text-sm mb-1">Supportive learning environment</div>
@@ -367,18 +433,20 @@ export default function Home() {
           </div>
           <div className="space-y-5">
             <div className="card p-7">
-              <h3 className="font-display text-xl font-semibold mb-4 text-white">Areas of Instruction</h3>
-              <div className="flex flex-wrap gap-2">
-                {areas.map((a) => <span key={a} className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-slate-200 hover:border-amber-400/30 hover:bg-amber-400/5 transition">{a}</span>)}
-              </div>
-            </div>
-            <div className="card p-7 border-amber-400/20 bg-gradient-to-br from-amber-400/10 to-transparent">
-              <h3 className="font-display text-xl font-semibold mb-4 text-amber-200">Teaching philosophy</h3>
+              <h3 className="font-display text-xl font-semibold mb-4 text-white">Teaching philosophy</h3>
               <ul className="space-y-3 text-slate-200">
                 {["Understand the market before risking capital.","Develop a strategy before executing a trade.","Protect your capital before pursuing returns."].map((p) => (
                   <li key={p} className="flex gap-3"><span className="text-amber-400 font-bold">&rarr;</span><span>{p}</span></li>
                 ))}
               </ul>
+            </div>
+            <div className="card p-7 border-amber-400/20 bg-gradient-to-br from-amber-400/10 to-transparent">
+              <h3 className="font-display text-xl font-semibold mb-4 text-amber-200">Areas of instruction</h3>
+              <div className="flex flex-wrap gap-2">
+                {["Cryptocurrency market fundamentals","Technical analysis & price action","Candlestick patterns","EMA & RSI indicators","Market structure & trend identification","15-Minute ORB strategy","Breakout & retest confirmation","Risk & position sizing","Trading psychology","TradingView & trading journals"].map((a) => (
+                  <span key={a} className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-slate-200">{a}</span>
+                ))}
+              </div>
             </div>
           </div>
         </div>
@@ -414,7 +482,7 @@ export default function Home() {
           <div className="max-w-3xl">
             <div className="section-kicker">Start your journey</div>
             <h2 className="font-display text-3xl sm:text-5xl font-bold mb-5 leading-tight">Ready to learn trading the <span className="grad-text-warm">professional way</span>?</h2>
-            <p className="text-slate-300 text-lg max-w-2xl mb-8 leading-relaxed">Join Eliza Academy's Trading &amp; Financial Markets Programme. Message us for the latest fee, schedule, and enrollment details.</p>
+            <p className="text-slate-300 text-lg max-w-2xl mb-8 leading-relaxed">Join Eliza Academy&rsquo;s Trading &amp; Financial Markets Programme. Message us for the latest batch, schedule, and enrollment details.</p>
             <div className="flex flex-wrap gap-4">
               <a href={SITE.whatsapp} className="btn-primary text-base">Enroll on WhatsApp</a>
               <a href={"mailto:" + SITE.email} className="btn-outline text-base">Email Us</a>
@@ -434,16 +502,14 @@ export default function Home() {
             </div>
           </div>
           <div className="flex flex-wrap gap-5 text-sm text-slate-400">
-            <a href="#program" className="hover:text-amber-300 transition">Curriculum</a>
-            <a href="#pricing" className="hover:text-amber-300 transition">Plans</a>
+            <a href="#program" className="hover:text-amber-300 transition">Program</a>
+            <a href="#pricing" className="hover:text-amber-300 transition">Fees</a>
             <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
             <a href={SITE.whatsapp} className="hover:text-amber-300 transition">WhatsApp</a>
           </div>
-          <div className="text-sm text-slate-500">© {new Date().getFullYear()} Eliza Academy. Educational purposes only.</div>
+          <div className="text-sm text-slate-500">&copy; {new Date().getFullYear()} Eliza Academy. Educational purposes only.</div>
         </div>
       </footer>
     </main>
   );
 }
-
-
