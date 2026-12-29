@@ -487,6 +487,7 @@ export default function Home() {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       <section className="section border-t border-white/10">
@@ -536,7 +537,6 @@ export default function Home() {
           <div className="mt-6 card p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <p className="text-sm text-slate-300"><span className="text-amber-300 font-semibold">Not in this list?</span> No problem ? students from all cities and regions of Pakistan can contact us on WhatsApp for enrollment.</p>
             <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-outline !py-2.5 !px-4 shrink-0">Ask on WhatsApp</a>
-          </div>
           </div>
         </div>
       </section>
@@ -606,6 +606,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 
