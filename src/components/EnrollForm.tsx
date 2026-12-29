@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { SITE } from "@/lib/site";
+import { WhatsAppIcon, CheckIcon } from "@/components/icons";
 
 const OPTIONS = [
   "Level 1 - Trading Fundamentals (Rs. 8,000)",
@@ -42,8 +43,11 @@ export default function EnrollForm() {
       "Phone: " + (phone || "-"),
       "Interested in: " + level,
       "Question/Details: " + (message || "-"),
+      "",
+      "Please share the schedule, fee details, and next steps."
     ];
-    const url = SITE.whatsapp + "?text=" + encodeURIComponent(lines.join("\n"));
+    const base = "https://wa.me/923160539959";
+    const url = base + "?text=" + encodeURIComponent(lines.join("\n"));
     window.open(url, "_blank", "noopener,noreferrer");
   }
 
@@ -51,6 +55,10 @@ export default function EnrollForm() {
 
   return (
     <form onSubmit={onSubmit} className="card p-6 sm:p-8 space-y-4">
+      <div className="rounded-xl border border-amber-400/20 bg-amber-400/5 p-4">
+        <p className="text-xs font-semibold text-amber-200 mb-1">Selected interest</p>
+        <p className="text-sm text-slate-200">{level}</p>
+      </div>
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
           <label className="block text-sm font-medium text-slate-200 mb-2">Your name</label>
@@ -69,11 +77,11 @@ export default function EnrollForm() {
       </div>
       <div>
         <label className="block text-sm font-medium text-slate-200 mb-2">Your question / details</label>
-        <textarea className={input + " min-h-[120px] resize-y"} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Write your question, preferred timing, or any details..." />
+        <textarea className={input + " min-h-[120px] resize-y"} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Write your question, city, preferred timing, or any details..." />
       </div>
       <div className="flex flex-wrap items-center gap-4 pt-2">
-        <button type="submit" className="btn-primary">Send on WhatsApp</button>
-        <p className="text-xs text-slate-400">This will open WhatsApp with your details. No data is stored on this website.</p>
+        <button type="submit" className="btn-primary gap-2"><WhatsAppIcon className="w-5 h-5" /> Send details on WhatsApp</button>
+        <p className="text-xs text-slate-400 max-w-xs">Opens WhatsApp in a new tab with your selected course and details pre-filled. No data is stored on this website.</p>
       </div>
     </form>
   );

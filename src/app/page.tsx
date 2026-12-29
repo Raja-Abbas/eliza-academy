@@ -1,5 +1,6 @@
 ﻿import { SITE } from "@/lib/site";
 import EnrollForm from "@/components/EnrollForm";
+import { CheckIcon, ArrowRightIcon, ChevronIcon } from "@/components/icons";
 
 const levels = [
   { level: "Level 1", name: "Trading Fundamentals", badge: "Beginner", duration: "4 weeks", classes: "8 classes", color: "from-emerald-400/20 to-teal-500/10", accent: "text-emerald-300", items: ["Financial market basics","Trading terminology","Candlesticks and chart reading","Support and resistance","TradingView introduction"] },
@@ -146,12 +147,12 @@ export default function Home() {
                 Learn crypto, Forex &amp; stock indices through a structured 3-level programme &mdash; from fundamentals to advanced strategy development, with real chart practice and risk-first discipline.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href="#enroll" className="btn-primary text-base">Enroll Now <span aria-hidden="true" className="ml-2">&rarr;</span></a>
+                <a href="#enroll" className="btn-primary text-base">Enroll Now <ArrowRightIcon className="w-4 h-4 ml-2" /></a>
                 <a href="#pricing" className="btn-outline text-base">View Fees</a>
               </div>
               <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
                 {["3 progressive levels","Practical chart workshops","Demo/paper trading - no real money required"].map((t) => (
-                  <div key={t} className="flex items-center gap-2"><span className="text-emerald-400">&#10003;</span><span>{t}</span></div>
+                  <div key={t} className="flex items-center gap-2"><span className="text-emerald-400"><CheckIcon className="w-4 h-4" /></span><span>{t}</span></div>
                 ))}
               </div>
               <div className="mt-10 grid grid-cols-3 gap-4 max-w-lg">
@@ -173,7 +174,7 @@ export default function Home() {
                       <div className="text-xs text-amber-300 font-semibold mb-1">STRUCTURED LEARNING PATH</div>
                       <div className="font-display font-bold text-white text-lg">Fundamentals &rarr; Analysis &rarr; Strategy</div>
                     </div>
-                    <div className="hidden sm:flex h-12 w-12 rounded-full bg-emerald-400/15 border border-emerald-400/30 items-center justify-center text-emerald-300 text-xl">&#8599;</div>
+                    <div className="hidden sm:flex h-12 w-12 rounded-full bg-emerald-400/15 border border-emerald-400/30 items-center justify-center text-emerald-300"><ArrowRightIcon className="w-5 h-5 -rotate-45" /></div>
                   </div>
                 </div>
               </div>
@@ -218,7 +219,7 @@ export default function Home() {
                   <span className="px-3 py-1 rounded-full bg-black/20 border border-white/10">{lv.classes}</span>
                 </div>
                 <ul className="space-y-2.5 text-sm text-slate-300 flex-1">
-                  {lv.items.map((it) => <li key={it} className="flex gap-2.5"><span className="text-amber-400 mt-0.5">&#9656;</span><span>{it}</span></li>)}
+                  {lv.items.map((it) => <li key={it} className="flex gap-2.5"><span className="text-amber-400 mt-0.5"><ChevronIcon className="w-4 h-4" /></span><span>{it}</span></li>)}
                 </ul>
               </div>
             ))}
@@ -281,6 +282,7 @@ export default function Home() {
                 {p.note && <p className="text-xs text-emerald-300 mb-5">{p.note}</p>}
                 <div className="mt-auto">
                   <a href={"?plan=" + p.plan + "#enroll"} className={p.featured ? "btn-primary w-full" : "btn-outline w-full"}>Enroll Now</a>
+                  <p className="text-[11px] text-slate-400 mt-3 text-center">Opens form with {p.level} selected</p>
                 </div>
               </div>
             ))}
@@ -373,7 +375,7 @@ export default function Home() {
                   ["Education with integrity", "No profit promises, no hype. Just skills, discipline, and responsible decision-making."],
                 ].map(([t,d]) => (
                   <div key={t} className="flex gap-4 card p-5 card-hover">
-                    <div className="mt-1 h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 font-bold shrink-0">&#10003;</div>
+                    <div className="mt-1 h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/25 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 shrink-0"><CheckIcon className="w-5 h-5" /></div>
                     <div><div className="font-semibold text-white font-display text-lg">{t}</div><p className="text-sm text-slate-400 mt-1 leading-relaxed">{d}</p></div>
                   </div>
                 ))}
@@ -421,7 +423,7 @@ export default function Home() {
             {outcomes.map((o, i) => (
               <div key={o} className="card card-hover p-5">
                 <div className="mb-4 flex items-center justify-between">
-                  <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-emerald-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-emerald-300 font-bold">&#10003;</div>
+                  <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-emerald-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-emerald-300"><CheckIcon className="w-5 h-5" /></div>
                   <span className="text-xs text-slate-500 font-display">{"0" + (i + 1)}</span>
                 </div>
                 <p className="text-sm text-slate-200 leading-relaxed">{o}</p>
@@ -460,7 +462,7 @@ export default function Home() {
               <h3 className="font-display text-xl font-semibold mb-4 text-white">Teaching philosophy</h3>
               <ul className="space-y-3 text-slate-200">
                 {["Understand the market before risking capital.","Develop a strategy before executing a trade.","Protect your capital before pursuing returns."].map((p) => (
-                  <li key={p} className="flex gap-3"><span className="text-amber-400 font-bold">&rarr;</span><span>{p}</span></li>
+                  <li key={p} className="flex gap-3"><span className="text-amber-400"><ArrowRightIcon className="w-4 h-4" /></span><span>{p}</span></li>
                 ))}
               </ul>
             </div>
@@ -495,7 +497,7 @@ export default function Home() {
                 <div className="p-5">
                   <h3 className="font-display text-xl font-bold text-white mb-2">{c.title}</h3>
                   <p className="text-sm text-slate-400 leading-relaxed mb-3">{c.text}</p>
-                  <span className="text-amber-300 text-sm font-semibold">Explore &rarr;</span>
+                  <span className="text-amber-300 text-sm font-semibold">Explore <span className="inline-flex align-middle"><ArrowRightIcon className="w-4 h-4" /></span></span>
                 </div>
               </a>
             ))}

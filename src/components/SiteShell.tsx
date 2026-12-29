@@ -25,7 +25,9 @@ export function Header() {
         <div className="flex items-center gap-3">
           <a href="/#enroll" className="btn-primary !px-5 !py-3 hidden sm:inline-flex">Enroll Now</a>
           <button onClick={()=>setOpen(v=>!v)} className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white" aria-label="Menu">
-            <span>{open?"?":"?"}</span>
+            <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              {open ? <path d="M6 6l12 12M18 6 6 18" /> : <><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></>}
+            </svg>
           </button>
         </div>
       </div>

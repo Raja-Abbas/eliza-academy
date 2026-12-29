@@ -1,6 +1,7 @@
 import { SITE } from "@/lib/site";
 import EnrollForm from "@/components/EnrollForm";
 import { Header, Footer } from "@/components/SiteShell";
+import { CheckIcon, ArrowRightIcon, ChevronIcon, WhatsAppIcon } from "@/components/icons";
 
 type Faq = { q: string; a: string };
 type Point = { title: string; text: string };
@@ -44,8 +45,8 @@ export default function LandingPage(props: {
               </h1>
               <p className="mt-6 text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed">{description}</p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href="#enroll" className="btn-primary text-base">Enroll Now <span aria-hidden="true" className="ml-2">&rarr;</span></a>
-                <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-outline text-base">WhatsApp Us</a>
+                <a href="#enroll" className="btn-primary text-base">Enroll Now <ArrowRightIcon className="w-4 h-4 ml-2" /></a>
+                <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-outline text-base"><WhatsAppIcon className="w-4 h-4 mr-2" /> WhatsApp Us</a>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-4 max-w-lg">
                 {stats.map((s) => (
@@ -78,7 +79,7 @@ export default function LandingPage(props: {
           <div className="grid md:grid-cols-3 gap-5">
             {points.map((p) => (
               <div key={p.title} className="card card-hover p-6">
-                <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 font-bold mb-4">&#10003;</div>
+                <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-amber-400/20 to-sky-400/20 border border-white/10 flex items-center justify-center text-amber-300 mb-4"><CheckIcon className="w-5 h-5" /></div>
                 <h3 className="font-display text-xl font-semibold text-white mb-2">{p.title}</h3>
                 <p className="text-sm text-slate-400 leading-relaxed">{p.text}</p>
               </div>
@@ -94,7 +95,7 @@ export default function LandingPage(props: {
             <h2 className="font-display text-3xl sm:text-4xl font-bold mb-6">{modulesTitle}</h2>
             <ul className="space-y-3">
               {modules.map((m) => (
-                <li key={m} className="flex gap-3 text-slate-200"><span className="text-amber-400 mt-0.5">&#9656;</span><span>{m}</span></li>
+                <li key={m} className="flex gap-3 text-slate-200"><span className="text-amber-400 mt-0.5"><ChevronIcon className="w-4 h-4" /></span><span>{m}</span></li>
               ))}
             </ul>
           </div>
@@ -121,14 +122,15 @@ export default function LandingPage(props: {
             <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">{ctaTitle}</h2>
             <p className="muted text-lg leading-relaxed mb-6">{ctaText}</p>
             <div className="card p-6 space-y-4">
-              <div className="flex gap-3"><span className="text-emerald-400">&#10003;</span><span className="text-slate-200">Pakistan-wide online classes & WhatsApp support</span></div>
-              <div className="flex gap-3"><span className="text-emerald-400">&#10003;</span><span className="text-slate-200">Beginner to advanced structured levels</span></div>
-              <div className="flex gap-3"><span className="text-emerald-400">&#10003;</span><span className="text-slate-200">Demo/paper trading practice (no real money required)</span></div>
-              <div className="flex gap-3"><span className="text-emerald-400">&#10003;</span><span className="text-slate-200">Clear fee structure in PKR</span></div>
+              <div className="flex gap-3"><span className="text-emerald-400 mt-0.5"><CheckIcon className="w-4 h-4" /></span><span className="text-slate-200">Pakistan-wide online classes & WhatsApp support</span></div>
+              <div className="flex gap-3"><span className="text-emerald-400 mt-0.5"><CheckIcon className="w-4 h-4" /></span><span className="text-slate-200">Beginner to advanced structured levels</span></div>
+              <div className="flex gap-3"><span className="text-emerald-400 mt-0.5"><CheckIcon className="w-4 h-4" /></span><span className="text-slate-200">Demo/paper trading practice (no real money required)</span></div>
+              <div className="flex gap-3"><span className="text-emerald-400 mt-0.5"><CheckIcon className="w-4 h-4" /></span><span className="text-slate-200">Clear fee structure in PKR</span></div>
             </div>
           </div>
           <div>
             <EnrollForm />
+            <p className="text-xs text-slate-400 mt-3">Tip: the form opens WhatsApp with your selected course and details so we know exactly what you want.</p>
           </div>
         </div>
       </section>
