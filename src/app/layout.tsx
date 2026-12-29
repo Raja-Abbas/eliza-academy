@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/site";
@@ -13,10 +13,20 @@ export const metadata: Metadata = {
   },
   description: SITE.description,
   keywords: [
-    "trading course", "financial markets course", "cryptocurrency trading education", "forex basics",
-    "stock indices trading", "technical analysis course", "risk management trading", "trading psychology",
-    "candlestick charts", "TradingView course", "ORB strategy", "opening range breakout", "Eliza Academy",
-    "trading education Pakistan", "learn trading online", "paper trading course",
+    "trading course for beginners","best trading course online","learn trading online","financial markets course",
+    "stock market trading course","crypto trading course for beginners","cryptocurrency trading course","forex trading course for beginners",
+    "forex trading classes online","technical analysis course","price action trading course","candlestick patterns course",
+    "trading psychology course","risk management trading course","trading course with live classes","online trading mentorship",
+    "trading academy","professional trading course","beginner to advanced trading course","stock indices trading course",
+    "TradingView course for beginners","ORB strategy course","opening range breakout strategy course","breakout and retest trading course",
+    "learn candlestick charts","how to read trading charts course","paper trading practice course","trading journal course",
+    "trading course for students","affordable trading course","crypto and forex trading course","learn crypto trading step by step",
+    "learn forex trading step by step","best trading mentor for beginners","trading course without real money","safe trading education",
+    "trading strategy course","market structure trading course","RSI and EMA trading strategy","day trading basics course",
+    "swing trading course beginners","financial literacy and trading course","online trading classes for beginners","join trading course",
+    "enroll in trading course","buy trading course online","trading coaching program","personal trading plan course",
+    "capital preservation trading course","trading workshop online","backtesting trading strategies course","cryptocurrency market fundamentals course",
+    "Eliza Academy trading course","trading education program"
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -25,9 +35,11 @@ export const metadata: Metadata = {
     url: SITE.url,
     siteName: SITE.name,
     type: "website",
+    locale: "en_US",
   },
   twitter: { card: "summary_large_image", title: SITE.title, description: SITE.description },
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
+  category: "education",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
