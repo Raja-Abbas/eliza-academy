@@ -109,8 +109,8 @@ export default function Home() {
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#070b14]/80 backdrop-blur-xl">
         <div className="container-shell h-[72px] flex items-center justify-between gap-4">
           <a href="#home" className="flex items-center gap-3">
-            <div className="h-11 w-11 rounded-xl bg-white flex items-center justify-center overflow-hidden ring-1 ring-white/20 shadow-lg shadow-black/20">
-              <img src="/logo.jpeg" alt="Eliza Academy logo" className="w-full h-full object-contain" />
+            <div className="h-12 w-[140px] flex items-center justify-center overflow-hidden">
+              <img src="/logo.jpeg" alt="Eliza Academy logo" className="h-full w-full object-contain" />
             </div>
             <div>
               <div className="font-display font-bold leading-none text-white tracking-tight text-lg">Eliza Academy</div>
@@ -543,8 +543,8 @@ export default function Home() {
       <footer className="border-t border-white/10 py-10 bg-[#050912]">
         <div className="container-shell flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-xl bg-white flex items-center justify-center overflow-hidden ring-1 ring-white/20">
-              <img src="/logo.jpeg" alt="Eliza Academy logo" className="w-full h-full object-contain" />
+            <div className="h-11 w-[130px] flex items-center justify-start overflow-hidden">
+              <img src="/logo.jpeg" alt="Eliza Academy logo" className="h-full w-full object-contain object-left" />
             </div>
             <div>
               <div className="font-display font-semibold text-white">Eliza Academy</div>
