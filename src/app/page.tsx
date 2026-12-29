@@ -118,7 +118,7 @@ export default function Home() {
             </div>
           </a>
           <nav className="hidden lg:flex items-center gap-6 text-sm text-slate-300">
-            <a href="#program" className="hover:text-amber-300 transition">Program</a>
+            <a href="/courses/" className="hover:text-amber-300 transition">Courses</a>
             <a href="#pricing" className="hover:text-amber-300 transition">Fees</a>
             <a href="#tools" className="hover:text-amber-300 transition">Tools</a>
             <a href="#coverage" className="hover:text-amber-300 transition">Pakistan</a>
@@ -476,6 +476,33 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section border-t border-white/10">
+        <div className="container-shell">
+          <div className="max-w-3xl mb-10">
+            <div className="section-kicker">Explore courses</div>
+            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-4">Choose your <span className="grad-text">learning path</span></h2>
+            <p className="muted text-lg leading-relaxed">Focused pages for the most searched trading courses in Pakistan. Pick your interest and enroll on WhatsApp.</p>
+          </div>
+          <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-5">
+            {[
+              {href:"/crypto-trading-course/", title:"Crypto Trading Course", text:"Learn cryptocurrency markets, charts, risk and strategy.", img:"https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=900&q=80"},
+              {href:"/forex-trading-course/", title:"Forex Trading Course", text:"Forex basics, MT5 demo practice, technical analysis and risk control.", img:"https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=900&q=80"},
+              {href:"/technical-analysis-course/", title:"Technical Analysis Course", text:"Candlesticks, market structure, TradingView, ORB and backtesting.", img:"https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=900&q=80"},
+              {href:"/trading-course-fees-pakistan/", title:"Fees in Pakistan (PKR)", text:"See clear level-wise pricing, schedule and complete programme fee.", img:"https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80"},
+            ].map((c) => (
+              <a key={c.href} href={c.href} className="card card-hover overflow-hidden group">
+                <div className="aspect-[4/3] overflow-hidden"><img src={c.img} alt={c.title} className="img-cover group-hover:scale-[1.03] transition duration-500" loading="lazy" /></div>
+                <div className="p-5">
+                  <h3 className="font-display text-xl font-bold text-white mb-2">{c.title}</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-3">{c.text}</p>
+                  <span className="text-amber-300 text-sm font-semibold">Explore &rarr;</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="coverage" className="section border-t border-white/10">
         <div className="container-shell">
           <div className="max-w-3xl mb-10">
@@ -552,9 +579,11 @@ export default function Home() {
             </div>
           </div>
           <div className="flex flex-wrap gap-5 text-sm text-slate-400">
-            <a href="#program" className="hover:text-amber-300 transition">Program</a>
-            <a href="#pricing" className="hover:text-amber-300 transition">Fees</a>
-            <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
+            <a href="/courses/" className="hover:text-amber-300 transition">Courses</a>
+            <a href="/crypto-trading-course/" className="hover:text-amber-300 transition">Crypto</a>
+            <a href="/forex-trading-course/" className="hover:text-amber-300 transition">Forex</a>
+            <a href="/technical-analysis-course/" className="hover:text-amber-300 transition">Technical Analysis</a>
+            <a href="/trading-course-fees-pakistan/" className="hover:text-amber-300 transition">Fees</a>
             <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-amber-300 transition">WhatsApp</a>
           </div>
           <div className="text-sm text-slate-500">&copy; {new Date().getFullYear()} Eliza Academy. Educational purposes only.</div>
@@ -563,5 +592,6 @@ export default function Home() {
     </main>
   );
 }
+
 
 
