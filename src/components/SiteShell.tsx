@@ -45,25 +45,21 @@ export function Header() {
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/10 py-10 bg-[#050912]">
-      <div className="container-shell flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-        <div className="flex items-center gap-3">
-          <div className="h-11 w-[130px] flex items-center justify-start overflow-hidden">
-            <img src="/logo.jpeg" alt="Eliza Academy logo" className="h-full w-full object-contain object-left" />
+    <footer className="border-t border-white/10 py-6 bg-[#050912]">
+      <div className="container-shell flex flex-col lg:flex-row items-center justify-between gap-4 text-center lg:text-left">
+        <div className="flex items-center gap-4">
+          <div className="h-10 w-[120px] flex items-center justify-center overflow-hidden shrink-0">
+            <img src="/logo.jpeg" alt="Eliza Academy logo" className="h-full w-full object-contain" />
           </div>
-          <div>
-            <div className="font-display font-semibold text-white">Eliza Academy</div>
-            <div className="text-sm text-slate-400">Trading &amp; Financial Markets Programme</div>
-          </div>
+          <p className="text-sm text-slate-400"><span className="text-white font-semibold">Eliza Academy</span> <span className="text-slate-600 mx-2">|</span> <span className="text-slate-500">&copy; {new Date().getFullYear()} Educational purposes only.</span></p>
         </div>
-        <div className="flex flex-wrap gap-5 text-sm text-slate-400">
+        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-slate-400">
           <a href="/" className="hover:text-amber-300 transition">Home</a>
           <a href="/courses/" className="hover:text-amber-300 transition">Courses</a>
           <a href="/trading-course-fees-pakistan/" className="hover:text-amber-300 transition">Fees</a>
           <a href="/#enroll" className="hover:text-amber-300 transition">Enroll</a>
           <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-amber-300 transition">WhatsApp</a>
         </div>
-        <div className="text-sm text-slate-500">&copy; {new Date().getFullYear()} Eliza Academy. Educational purposes only.</div>
       </div>
     </footer>
   );
