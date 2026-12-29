@@ -50,12 +50,21 @@ const faqs = [
   { q: "Do I need to trade with real money?", a: "No. Students are not required to trade with real money. Learning includes demo/practice environments and paper-trading style exercises." },
   { q: "Does this course guarantee profits?", a: "No. This is an educational programme, not a guarantee of trading profits or investment returns. The focus is on knowledge, discipline, risk management, and responsible decision-making." },
   { q: "What markets are covered?", a: "The programme covers financial market fundamentals including cryptocurrency, Forex, and stock indices, with practical chart analysis and strategy development." },
+  { q: "Can I join from any city in Pakistan?", a: "Yes. Students from Karachi, Lahore, Islamabad, Rawalpindi, Peshawar, Quetta, Faisalabad, Multan, and all other cities/regions of Pakistan can join through online learning and WhatsApp enrollment support." },
   { q: "What is the class schedule?", a: "The planned schedule is two evenings per week: Tuesday (Theory and chart analysis, 90 min) and Thursday (Practical trading workshop, 90 min). Contact us to confirm the next batch timing." },
   { q: "Which software/tools will I learn?", a: "Students learn practical tools including TradingView for chart analysis, MetaTrader 5 for demo trading practice, Binance for crypto market education/demonstrations, and a trading journal for performance tracking." },
   { q: "How do I enroll?", a: "Message us on WhatsApp or email with the level/program you want. We will confirm the schedule, fee, and enrollment steps." },
   { q: "Who is the instructor?", a: "The programme is led by Elizabeth C.J. Walker, Founder & Lead Trading Instructor at Eliza Academy, specialising in practical trading education and technical chart analysis." },
 ];
 
+
+const coverage = [
+  { name: "Punjab", cities: ["Lahore", "Rawalpindi", "Faisalabad", "Multan", "Gujranwala", "Sialkot", "Bahawalpur", "Sargodha"] },
+  { name: "Sindh", cities: ["Karachi", "Hyderabad", "Sukkur", "Larkana"] },
+  { name: "Khyber Pakhtunkhwa", cities: ["Peshawar", "Abbottabad", "Mardan", "Swat", "Mansehra"] },
+  { name: "Balochistan", cities: ["Quetta", "Gwadar", "Khuzdar"] },
+  { name: "Islamabad & AJK/GB", cities: ["Islamabad", "Mirpur (AJK)", "Muzaffarabad", "Gilgit", "Skardu"] },
+];
 const ticker = ["Crypto", "Forex", "Stock Indices", "Price Action", "Risk Management", "Trading Psychology", "TradingView", "MetaTrader 5", "ORB Strategy", "Paper Trading"];
 
 const IMGS = {
@@ -67,8 +76,9 @@ const IMGS = {
 };
 
 export default function Home() {
+  const areaServed = ["Pakistan","Punjab","Sindh","Khyber Pakhtunkhwa","Balochistan","Islamabad","Azad Kashmir","Gilgit-Baltistan","Karachi","Lahore","Islamabad","Rawalpindi","Faisalabad","Multan","Peshawar","Quetta","Sialkot","Gujranwala","Hyderabad","Abbottabad"];
   const schemas = [
-    { "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: SITE.url, email: SITE.email, description: SITE.description },
+    { "@context": "https://schema.org", "@type": "EducationalOrganization", name: SITE.name, url: SITE.url, email: SITE.email, description: SITE.description, areaServed: areaServed, contactPoint: { "@type": "ContactPoint", contactType: "enrollment", telephone: "+92-316-0539959", availableLanguage: ["English","Urdu"] } },
     { "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: SITE.url, inLanguage: "en", potentialAction: { "@type": "ContactAction", target: SITE.whatsapp, name: "Enroll or enquire" } },
     {
       "@context": "https://schema.org", "@type": "Course",
@@ -77,6 +87,7 @@ export default function Home() {
       provider: { "@type": "Organization", name: SITE.name, url: SITE.url },
       instructor: { "@type": "Person", name: "Elizabeth C.J. Walker", jobTitle: "Founder & Lead Trading Instructor" },
       educationalLevel: "Beginner to Advanced",
+      areaServed: areaServed,
       inLanguage: "en",
       url: SITE.url,
       teaches: ["Trading fundamentals","Technical analysis","Risk management","Trading psychology","TradingView","MetaTrader 5","Cryptocurrency market basics","Forex basics","Stock indices basics"],
@@ -108,7 +119,7 @@ export default function Home() {
             <a href="#program" className="hover:text-amber-300 transition">Program</a>
             <a href="#pricing" className="hover:text-amber-300 transition">Fees</a>
             <a href="#tools" className="hover:text-amber-300 transition">Tools</a>
-            <a href="#schedule" className="hover:text-amber-300 transition">Schedule</a>
+            <a href="#coverage" className="hover:text-amber-300 transition">Pakistan</a>
             <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
           </nav>
           <a href="#enroll" className="btn-primary !px-5 !py-3">Enroll Now</a>
@@ -463,6 +474,30 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="coverage" className="section border-t border-white/10">
+        <div className="container-shell">
+          <div className="max-w-3xl mb-10">
+            <div className="section-kicker">Across Pakistan</div>
+            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-4">Learn from anywhere in <span className="grad-text">Pakistan</span></h2>
+            <p className="muted text-lg leading-relaxed">Eliza Academy supports students across Pakistan through online learning and WhatsApp enrollment support. Whether you are in a major city or another area, you can join, ask questions, and start learning.</p>
+          </div>
+          <div className="grid sm:grid-cols-2 xl:grid-cols-5 gap-4">
+            {coverage.map((r) => (
+              <div key={r.name} className="card p-5">
+                <h3 className="font-display font-semibold text-white mb-3">{r.name}</h3>
+                <div className="flex flex-wrap gap-2">
+                  {r.cities.map((c) => <span key={c} className="text-xs px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-300">{c}</span>)}
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="mt-6 card p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <p className="text-sm text-slate-300"><span className="text-amber-300 font-semibold">Not in this list?</span> No problem ? students from all cities and regions of Pakistan can contact us on WhatsApp for enrollment.</p>
+            <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-outline !py-2.5 !px-4 shrink-0">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
       <section id="faq" className="section border-t border-white/10 bg-[#0a1020]">
         <div className="container-shell max-w-4xl">
           <div className="text-center mb-10">
@@ -524,4 +559,5 @@ export default function Home() {
     </main>
   );
 }
+
 
