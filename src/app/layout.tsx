@@ -31,6 +31,9 @@ export const metadata: Metadata = {
 
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   category: "education",
+  verification: {
+    google: "63Sl9ZgPb0sqPgw74dph6U8MaWrYhhuG6ZG_YjTmpjs",
+  },
   icons: {
     icon: "/logo.jpeg",
     shortcut: "/logo.jpeg",
