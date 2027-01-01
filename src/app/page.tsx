@@ -660,6 +660,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section border-t border-white/10">
+        <div className="container-shell">
+          <div className="card p-8 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+            <div className="max-w-2xl">
+              <div className="section-kicker">Our network</div>
+              <h2 className="font-display text-2xl sm:text-4xl font-bold mb-3">Also from our education network</h2>
+              <p className="muted leading-relaxed">Eliza Academy is part of the same team behind <span className="text-white font-semibold">RA Academy</span> ? an online tuition and skill-courses platform for school/college students. If you need subject tuition or AI/coding courses, visit RA Academy.</p>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+              <a href="https://ra-academy-atd.netlify.app/" target="_blank" rel="noopener noreferrer" className="btn-outline">Visit RA Academy <ArrowRightIcon className="w-4 h-4 ml-2" /></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section border-t border-white/10 relative overflow-hidden">
         <div className="absolute inset-0">
           <img src={IMGS.chart} alt="" className="w-full h-full object-cover opacity-20" loading="lazy" />
@@ -692,6 +707,7 @@ export default function Home() {
             <a href="/crypto-trading-course/" className="hover:text-amber-300 transition">Crypto</a>
             <a href="/forex-trading-course/" className="hover:text-amber-300 transition">Forex</a>
             <a href="/trading-course-fees-pakistan/" className="hover:text-amber-300 transition">Fees</a>
+            <a href="https://ra-academy-atd.netlify.app/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-300 transition">RA Academy</a>
             <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-amber-300 transition">WhatsApp</a>
           </div>
         </div>
