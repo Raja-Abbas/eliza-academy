@@ -162,11 +162,11 @@ export default function Home() {
             </div>
           </a>
           <nav className="hidden lg:flex items-center gap-6 text-sm text-slate-300">
-            <a href="/courses/" className="hover:text-amber-300 transition">Courses</a>
+            <a href="#departments" className="hover:text-amber-300 transition">Departments</a>
+            <a href="/courses/" className="hover:text-amber-300 transition">Trading Courses</a>
             <a href="#pricing" className="hover:text-amber-300 transition">Fees</a>
-            <a href="#tools" className="hover:text-amber-300 transition">Tools</a>
-            <a href="#coverage" className="hover:text-amber-300 transition">Pakistan</a>
-            <a href="#faq" className="hover:text-amber-300 transition">FAQ</a>
+            <a href="#schedule" className="hover:text-amber-300 transition">Schedule</a>
+            <a href="#faq" className="hover:text-amber-300 transition">FAQs</a>
           </nav>
           <a href="#enroll" className="btn-primary !px-5 !py-3">Enroll Now</a>
         </div>
