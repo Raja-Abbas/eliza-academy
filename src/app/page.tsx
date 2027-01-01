@@ -1,4 +1,4 @@
-﻿import { SITE } from "@/lib/site";
+import { SITE } from "@/lib/site";
 import EnrollForm from "@/components/EnrollForm";
 import { CheckIcon, ArrowRightIcon, ChevronIcon } from "@/components/icons";
 
@@ -46,6 +46,41 @@ const outcomes = [
   "Build a structured trading plan",
 ];
 
+const departments = [
+  {
+    name: "Trading & Financial Markets",
+    status: "Open for enrollment",
+    active: true,
+    icon: "chart",
+    desc: "The academy's flagship practical programme. Students learn how financial markets work with responsible risk management ? not unrealistic promises of getting rich.",
+    items: ["Cryptocurrency trading", "Forex and gold market education", "Market structure and price action", "Technical analysis", "Risk management", "Trading psychology", "Practical chart analysis and simulated trading"],
+  },
+  {
+    name: "Professional Development",
+    status: "Planned department",
+    active: false,
+    icon: "briefcase",
+    desc: "Career and workplace skills designed to build confidence, communication, and professional readiness.",
+    items: ["Communication skills", "English speaking and writing", "Business management", "Leadership and confidence development", "Entrepreneurship", "Career preparation"],
+  },
+  {
+    name: "Technology & Digital Skills",
+    status: "Planned department",
+    active: false,
+    icon: "laptop",
+    desc: "Modern digital skills for students who want to build, create, and work with technology.",
+    items: ["Graphic designing", "Web development", "Programming", "Artificial intelligence", "Digital marketing", "Business automation"],
+  },
+  {
+    name: "Personal Development",
+    status: "Planned department",
+    active: false,
+    icon: "mind",
+    desc: "Core life skills that support academic, professional, and personal growth.",
+    items: ["Critical thinking", "Problem-solving", "Public speaking", "Discipline and accountability", "Teamwork", "Decision-making"],
+  },
+];
+
 const faqs = [
   { q: "Is this trading course for beginners?", a: "Yes. Level 1 starts from the basics and is designed for complete beginners. You can progress to Level 2 and Level 3 as your skills grow." },
   { q: "Do I need to trade with real money?", a: "No. Students are not required to trade with real money. Learning includes demo/practice environments and paper-trading style exercises." },
@@ -75,6 +110,14 @@ const IMGS = {
   mentor: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
   market: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
 };
+
+function DeptIcon({ kind }: { kind: string }) {
+  const c = "w-5 h-5";
+  if (kind === "chart") return (<svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-7"/><circle cx="19" cy="6" r="1.2" fill="currentColor" stroke="none"/></svg>);
+  if (kind === "briefcase") return (<svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>);
+  if (kind === "laptop") return (<svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>);
+  return (<svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M12 3a7 7 0 0 0-4 12.7V18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 3Z"/><path d="M9 21h6"/></svg>);
+}
 
 export default function Home() {
   const areaServed = ["Pakistan","Punjab","Sindh","Khyber Pakhtunkhwa","Balochistan","Islamabad","Azad Kashmir","Gilgit-Baltistan","Karachi","Lahore","Islamabad","Rawalpindi","Faisalabad","Multan","Peshawar","Quetta","Sialkot","Gujranwala","Hyderabad","Abbottabad"];
@@ -259,6 +302,43 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="departments" className="section border-t border-white/10 bg-[#0a1020] relative overflow-hidden">
+        <div className="glow anim-pulse-glow" style={{width:420,height:420,top:-40,right:"-5%",background:"rgba(56,189,248,.12)"}} />
+        <div className="container-shell relative">
+          <div className="max-w-3xl mb-12">
+            <div className="section-kicker">Academy departments</div>
+            <h2 className="font-display text-3xl sm:text-5xl font-bold mb-4">More than one skill. <span className="grad-text">One academy vision.</span></h2>
+            <p className="muted text-lg leading-relaxed">Eliza Academy is being built as a practical learning academy. Trading &amp; Financial Markets is our current open programme, with more departments planned as the academy grows.</p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-6">
+            {departments.map((d) => (
+              <div key={d.name} className={"card card-hover p-7 " + (d.active ? "border-amber-400/35 ring-glow bg-gradient-to-b from-amber-400/[0.08] to-white/[0.02]" : "")}>
+                <div className="flex items-start justify-between gap-4 mb-4">
+                  <div className="flex items-center gap-3">
+                    <div className={"h-11 w-11 rounded-xl border flex items-center justify-center " + (d.active ? "bg-amber-400/15 border-amber-400/25 text-amber-300" : "bg-white/5 border-white/10 text-sky-300")}>
+                      <DeptIcon kind={d.icon} />
+                    </div>
+                    <h3 className="font-display text-xl font-bold text-white">{d.name}</h3>
+                  </div>
+                  <span className={"text-[10px] px-2.5 py-1 rounded-full border font-semibold uppercase tracking-wider whitespace-nowrap " + (d.active ? "bg-emerald-400/10 text-emerald-300 border-emerald-400/20" : "bg-white/5 text-slate-300 border-white/10")}>{d.status}</span>
+                </div>
+                <p className="text-sm text-slate-400 leading-relaxed mb-5">{d.desc}</p>
+                <ul className="grid sm:grid-cols-2 gap-x-4 gap-y-2 text-sm text-slate-300">
+                  {d.items.map((it) => (
+                    <li key={it} className="flex gap-2.5"><span className={d.active ? "text-amber-400 mt-0.5" : "text-sky-400 mt-0.5"}><ChevronIcon className="w-4 h-4" /></span><span>{it}</span></li>
+                  ))}
+                </ul>
+                {d.active ? (
+                  <a href="#enroll" className="btn-primary mt-6 inline-flex">Enroll in Trading Programme</a>
+                ) : (
+                  <p className="mt-6 text-xs text-slate-400">Availability and details will be announced. <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className="text-amber-300 hover:text-amber-200 underline underline-offset-2">Ask on WhatsApp</a>.</p>
+                )}
+              </div>
+            ))}
           </div>
         </div>
       </section>
